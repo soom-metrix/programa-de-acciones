@@ -19,7 +19,7 @@ En el PPT del M2 hay slides ocultos (`show="0"`) porque se repiten con el M1 en 
 El PDF del M2 no trae los ocultos: su imagen se toma del slide equivalente del M1 (`pipeline/m2/hidden_map.json`, slide M2 → slide M1) y la banda indica de qué slide del M1 sale. Excepciones: slide 79 (imagen del M1 adaptada con «Ruta IRRP» / «Conocer la Ruta PSP», generada con `render_en.py` y diccionarios variantes) y slide 81 (solo sonido de cierre, sin imagen). La locución de los ocultos es la del PPT del M2 (idéntica a la del M1).
 
 ## Estructura del repo
-- `index.html` – página de revisión (lee `data.js`). Configuración arriba del `<script>`: `STORE_KEY`, `REPO`, `HIDDEN_NOTE`.
+- `index.html` – página de revisión (lee `data.js`). Configuración arriba del `<script>`: `STORE_KEY` (v2 desde la entrega al cliente: reinicia el almacenamiento local), `REPO`, `HIDDEN_NOTE`.
 - `data.js` – generado por `pipeline/mk_data.py` a partir de `data_<mod>.json`. No editar a mano.
 - `img/<mod>/es|en/sNN.jpg` – imágenes por número de slide del PPT (1600×900).
 - `pipeline/` – scripts (PyMuPDF): `paras.py` (agrupa líneas del PDF en párrafos con estilos `[1]…[/1]`), `render_en.py` (reemplaza los textos en el PDF y exporta las imágenes EN), `render.py` (imágenes ES), `mapping.py` (página del PDF ↔ slide del PPT), `build_tr.py`, `build_site.py`, `mk_data.py`; `fonts/` (TeX Gyre Adventor ≈ ITC Avant Garde; Jost ≈ Futura).
