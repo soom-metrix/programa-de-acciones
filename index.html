@@ -388,7 +388,7 @@ document.addEventListener("mouseup", e => {
 document.addEventListener("click", e => {
   if (swallow) { swallow = false; return; }
   const pin = e.target.closest(".pin"); if (pin) { openView(pin.dataset.id, e.clientX, e.clientY); return; }
-  if (pop && pop.contains(e.target)) return;
+  if ((pop && pop.contains(e.target)) || e.target.closest(".pop") || !e.target.isConnected) return;
   if (e.target.closest("#drawer,.bar,#guide")) return;
   const cardEl = e.target.closest(".card");
   if (!cardEl || !$("#app").classList.contains("cm")) { closePop(); return; }
