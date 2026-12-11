@@ -251,7 +251,7 @@ def render_page(page, tr, report, n, groups, visinfo, skipset, ovr, seen=()):
         st0 = styles[0]
         fam0 = st0[0]
         is_title = fam0.startswith('J')
-        o = ovr.get(es, {})
+        o = ovr.get(info['es'], {})
         seqmax = max(l['seq'] for l in lines_)
         cont = find_container(conts, rect, seqmax)
         W = page.rect.width
@@ -354,7 +354,7 @@ RASTER_TITLES = {
 
 
 def strip_title_images(page, n):
-    t = RASTER_TITLES.get(n)
+    t = None if os.environ.get('NORASTER') else RASTER_TITLES.get(n)
     if not t:
         return
     band = fitz.Rect(t['band'])
@@ -370,7 +370,7 @@ def strip_title_images(page, n):
 
 
 def draw_raster_title(path, n):
-    t = RASTER_TITLES.get(n)
+    t = None if os.environ.get('NORASTER') else RASTER_TITLES.get(n)
     if not t:
         return
     from PIL import Image, ImageDraw, ImageFont

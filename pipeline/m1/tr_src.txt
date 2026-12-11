@@ -103,12 +103,12 @@
 103	Percentage based on band
 104	Base salary
 105	Initial award size
-106	Granted as options at nil cost
+106	Granted as options on a nil-cost basis
 107	The number of options that finally vest will depend on the company's performance over 3 years.
 108	In a traditional share plan, the employee buys the shares by paying an exercise price. In your plan, Inchcape gives them to you without you having to pay anything — hence the name "nil-cost". The only cost that may apply is tax at the time of exercise, according to the laws of your country.
 109	nil cost
 110	Performance metrics
-111	Over 3 years, Inchcape's performance is assessed using [1]  four metrics:  [/1]
+111	Over 3 years, Inchcape's performance is assessed using [1]these four metrics:[/1]
 112	=
 113	=
 114	=

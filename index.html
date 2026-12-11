@@ -202,7 +202,7 @@ function card(s, side) {
   const txt = fmtText(side === "es" ? s.es : s.en);
   const lab = side === "es" ? "Locución" : "Voice-over";
   return `<div class="card${s.hidden ? " hid" : ""}" data-n="${s.n}" data-side="${side}">
-    <div class="im">${img ? `<img loading="lazy" decoding="async" src="${esc(img)}" alt="Slide ${s.n} ${side.toUpperCase()}">` : `<div class="pend">Imagen pendiente</div>`}</div>
+    <div class="im">${img ? `<img loading="lazy" decoding="async" src="${esc(img)}" alt="Slide ${s.n} ${side.toUpperCase()}">` : `<div class="pend">${s.noimg ? (side === "es" ? "Sin imagen: el slide solo tiene el sonido de cierre." : "No image: this slide only has the closing sound.") : "Imagen pendiente"}</div>`}</div>
     <div class="txt${txt ? "" : " none"}"><span class="lab">${lab}</span>${txt || (side === "es" ? "Sin locución" : "No voice-over")}</div>
   </div>`;
 }
@@ -216,7 +216,7 @@ function render() {
   }
   sc.innerHTML = m.slides.map(s => `<div class="row" id="r${s.n}">
       <div class="num">SLIDE ${s.n}${s.section ? `<span class="sec">· ${esc(s.section)}</span>` : ""}</div>
-      ${s.hidden ? `<div class="hidnote"><b>⚠ ES:</b>${esc(HIDDEN_NOTE.es)}<br><b>⚠ EN:</b>${esc(HIDDEN_NOTE.en)}</div>` : ""}
+      ${s.hidden ? `<div class="hidnote"><b>⚠ ES:</b>${esc(HIDDEN_NOTE.es)}<br><b>⚠ EN:</b>${esc(HIDDEN_NOTE.en)}${s.from ? `<br><small>${s.adapted ? `Imagen: slide ${s.from} del M1 adaptado a la ruta IRRP (textos «Ruta IRRP» / «Conocer la Ruta PSP», según el PPT del M2).` : `Imagen: slide ${s.from} del M1 (mismo contenido; este slide no viene en el PDF del M2).`}</small>` : ""}</div>` : ""}
       ${card(s, "es")}${card(s, "en")}
     </div>`).join("");
   $("#total").textContent = "de " + m.slides[m.slides.length - 1].n;

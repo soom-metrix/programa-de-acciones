@@ -1,1 +1,20 @@
-{"Otorgado como opciones de coste cero": {"align": "right"}, "Durante 3 años, el desempeño de Inchcape se evalúa con [1]cuatro métricas:[/1]": {"align": "right"}}
+{
+"Otorgado como opciones de coste cero": {
+"align": "right",
+"box": [
+880,
+742,
+1537,
+777
+]
+},
+"Durante 3 años, el desempeño de Inchcape se evalúa con [1]cuatro métricas:[/1]": {
+"align": "right",
+"box": [
+300,
+266,
+1478,
+303
+]
+}
+}

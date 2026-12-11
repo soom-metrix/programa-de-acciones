@@ -1,0 +1,195 @@
+1	RUTA IRRP
+2	Nivel 1
+3	Nivel 1: Conoce tu programa
+3	Tu progreso
+3	25%
+3	Nivel 4
+3	Nivel 2
+3	Nivel 3
+3	Test Drive “Pon en práctica tus decisiones”
+3	Conoce tu programa
+3	Ponte en marcha
+3	Prepárate para decidir
+3	Ya estamos en la [1]ruta IRRP.[/1]Comencemos por entender cómo se determina tu premio, su relación con tu salario y cómo el desempeño de Inchcape influye en el proceso.
+4	IRRP
+4	Plan de Reclutamiento y Retención
+4	Premio selectivo en acciones para impulsar el talento.
+4	Talento
+4	Participación
+4	Vigencia
+4	Reconoce el talento y potencial de los colaboradores.
+4	Brinda la oportunidad de participar en el valor de la compañía a través de acciones.
+4	Cada premio tiene una vigencia de un año.
+4	No es un beneficio automático ni recurrente.
+5	¿Quién puede recibir este premio?
+5	Cualquier nivel de la organización
+5	Puede considerarse a colaboradores de diferentes niveles.
+5	Otorgamiento selectivo
+5	Considera el potencial, el talento y las necesidades específicas del negocio.
+5	No define tu desempeño
+5	No recibirlo no significa que tu contribución sea menos valiosa.
+6	¿Cómo se otorga un premio IRRP?
+6	Períodos de postulación
+6	Abril
+6	Septiembre
+6	1
+6	2
+6	3
+6	Evaluación y aprobación
+6	Sustento
+6	Nominación
+6	Cada nominación debe estar debidamente justificada.
+6	Participan distintas instancias, incluyendo REMCO Regional y Global.
+6	El jefe directo postula al colaborador.
+6	La nominación no garantiza el otorgamiento del premio ni su renovación automática.
+7	¿Cómo se determina el tamaño del premio?
+7	Un premio definido para ti,[1] de manera individua[/1]
+7	10% – 20%
+7	del salario (generalmente)
+7	* El monto que te corresponde se establece al momento de recibir el premio.
+8	¿Qué necesitas para consolidar tu premio?
+8	100% Vesting
+8	Condiciones cumplidas
+8	Consolidación del premio
+8	Continuidad laboral y condiciones del premio
+8	*Sujeto al cumplimiento de las condiciones aplicables al premio.
+9	Elige tu programa
+9	¿Cuánto tiempo debes esperar?
+9	VESTING
+9	OTORGAMIENTO
+9	Se consolida el premio
+9	Recibes el premio
+9	PERÍODO DE VESTING
+9	Típicamente 1 año
+10	Podrían aumentar el porcentaje de consolidación de mi premio, siempre que cumpla el período establecido.
+10	MINI DRIVE TEST 1
+10	A
+10	Recibiste un premio IRRP con un período de vesting de 1 año. Durante una reunión, escuchas que Inchcape ha obtenido excelentes resultados de desempeño y que esto podría beneficiar a quienes participan en sus programas de acciones. [1]¿Cómo podrían influir esos resultados en la consolidación de tu IRRP?[/1]
+10	No modifican el porcentaje de consolidación de mi IRRP, que depende de cumplir las condiciones del premio.
+10	B
+10	Podrían permitir que mi premio se consolide antes de la fecha prevista, si los resultados son suficientemente buenos.
+10	C
+10	Hemos llegado al primer punto de control.
+10	[1]¡Pon a prueba lo aprendido![/1] Selecciona tu respuesta para completar el primer nivel.
+11	¡Muy bien!
+11	El IRRP se consolida al 100 % cuando se cumplen las condiciones de empleo establecidas. Los resultados de las métricas de desempeño no determinan su consolidación.
+12	Inténtalo nuevamente.
+12	Piensa en qué determina la consolidación de tu IRRP: ¿los resultados generales de Inchcape o las condiciones específicas de tu premio?
+13	Nivel 2: Ponte en marcha
+13	¿Qué etapas atraviesa tu premio?
+13	01
+13	02
+13	03
+13	04
+13	Otorgamiento
+13	Vesting
+13	Ejercicio
+13	Resultado del ejercicio
+13	[1]¡Ten en cuenta el plazo![/1]Si no ejerces tus opciones dentro de los 6 meses posteriores al vesting, estas caducan definitivamente.
+13	*Consulta tu carta de concesión para conocer las fechas y los plazos exactos de tu premio.
+13	Da clic a cada una para conocer de qué tratan.
+13	¡Muy bien! Ahora vayamos a profundizar.
+14	Recibes opciones de coste cero que te dan derecho a recibir acciones en el futuro, sujeto a condiciones.
+14	Tus opciones pueden consolidarse al cumplirse las condiciones del programa.
+14	Puedes recibir dinero en efectivo o conservar tus acciones, según la alternativa elegida.
+14	Utilizas tus opciones consolidadas para recibir acciones.
+15	4. RESULTADO DEL EJERCICIO
+15	1. OTORGAMIENTO
+15	2. VESTING
+15	3. EJERCICIO
+15	[1]Otorgamiento:[/1]Recibes opciones
+15	En el IRRP, recibes un premio en forma de opciones de coste cero.
+15	Estas opciones te dan el derecho a recibir acciones en el futuro, siempre que se cumplan las condiciones del programa.
+15	Colaborador/a
+15	Premio PSP otorgado
+15	Premio otorgado ≠ acciones disponibles
+15	Opciones otorgada
+16	[1]Vesting:[/1]Tus opciones pueden consolidarse al cumplirse las condiciones.
+16	Recibes las notificaciones
+16	Consultas tus opciones
+16	Decides qué hacer
+16	Se procesan los impuestos
+16	4
+16	Ejercer y vender
+16	Aproximadamente 10 días antes, Reward te envía un correo con:
+16	En EquatePlus, tus opciones consolidadas quedan disponibles para ejercicio.
+16	Ejercer y conservar
+16	Fecha de vesting Resultado del IRRP Opciones disponibles Plazo de ejercicio Cómo acceder a EquatePlus.
+16	[1]Tienes[/1][2]6 meses[/2]desde la fecha de vesting para ejercer tus opciones antes de que caduquen.
+16	La cantidad refleja tu otorgamiento original, los equivalentes de dividendos acumulados y el resultado del vesting.
+16	El tratamiento fiscal depende de tu país.
+16	¡No dejes vencer el plazo!
+16	Tu objetivo es ejercer antes de que venza el plazo. Esperar a que suba el precio de las acciones puede poner en riesgo tu premio. Las opciones no ejercidas a tiempo caducan definitivamente.
+16	EquatePlus también te notificará.
+17	MINI DRIVE TEST 2
+17	Lee las tarjetas y relaciona cada una con la etapa del IRRP correspondiente.
+17	Cumples las condiciones de tu premio y tus opciones quedan disponibles para ejercerlas.
+17	Inchcape anuncia una distribución de dividendos. Como ya posees acciones, podrías recibir un pago.
+17	Inchcape te ha concedido un premio IRRP en forma de opciones de coste cero.
+17	Ingresas a EquatePlus y utilizas tus opciones consolidadas para recibir las acciones correspondientes.
+17	Impuestos
+19	Nivel 3: Prepárate para decidir
+19	Tus opciones IRRP ya están consolidadas.
+19	Ahora tienes dos alternativas:
+19	Conservar
+19	Vender
+19	Ya sabes cómo funciona tu premio IRRP y cuándo puedes ejercer tus opciones. Ahora es momento de conocer las alternativas disponibles.
+20	Antes de tomar una decisión, revisa este checklist…
+20	La mejor preparación es contar con información clara antes de actuar.
+20	[1]¿Conozco[/1]mi plazo de 6 meses para ejercer mis opciones IRRP[1] y sé que, si no actúo, caducarán?[/1]
+20	¿Tengo [1]actualizados mis datos[/1]de contacto y bancarios en [1]EquatePlus?[/1]
+20	[1]¿Comprendo cómo funcionan las[/1]alternativas de vender y conservar?
+20	¿Conozco las posibles [1]obligaciones fiscales[/1] de mi país?
+20	[1]¿He considerado la[/1]variación del precio de las acciones y mis necesidades financieras?
+20	¿Mi país permite conservar acciones de una empresa cotizada en Reino Unido?
+20	*Si tienes dudas sobre si tu país permite conservar acciones de una empresa cotizada en el Reino Unido, consulta a Shares Admin o a un asesor fiscal local antes de tomar una decisión.
+21	MINI DRIVE TEST 3
+21	Ejercer solo las opciones necesarias para obtener dinero y dejar las demás sin ejercer.
+21	Han pasado cinco meses desde el vesting y tus opciones IRRP están disponibles para ejercicio. Quieres obtener algo de dinero ahora, pero también conservar acciones porque consideras que su valor podría aumentar en el futuro.
+21	Ejercer todas las opciones consolidadas, recibir las acciones y luego vender una parte y conservar el resto.
+21	Sabes que pueden aplicarse impuestos y que el precio de las acciones puede variar.
+21	Esperar hasta el final de los 12 meses para que el sistema venda automáticamente las acciones.
+21	¿Qué camino debes tomar?
+21	¡Pon a prueba lo aprendido!
+21	Lee atentamente la situación y elige cómo continuar tu recorrido.
+22	¡Buena decisión!
+22	En IRRP debes ejercer todas tus opciones consolidadas juntas. Luego puedes vender algunas acciones y conservar el resto. Además, estás actuando antes del vencimiento de los seis meses.
+23	Recuerda que no puedes ejercer solo una parte de tus opciones consolidadas. Debes ejercerlas juntas y después decidir qué acciones vender o conservar.
+24	En IRRP no existe el ejercicio automático después de 12 meses. Si no ejerces dentro de los seis meses posteriores al vesting, tus opciones caducan.
+25	Nivel 4: Test Drive “Pon en práctica tus decisiones”
+25	¡Me confirmaron un premio IRRP! Su valor de referencia equivale al 15 % de mi salario anual.
+25	1/3
+25	¿Cómo debería interpretar Carlos el premio IRRP que recibió?
+25	¡Felicitaciones! Es un reconocimiento importante. ¿Ya revisaste cómo se entregará?
+25	Como un pago adicional en efectivo equivalente al 15 % de su salario, que recibirá al cumplirse el período establecido.
+25	Sí, recibiré opciones de coste cero. Quiero tener claro qué representa ese 15 % antes de planificar cómo aprovechar mi premio.
+25	Como un premio individual otorgado en opciones de coste cero, cuyo valor de referencia se calculó sobre su salario, pero cuyo valor futuro dependerá de las acciones.
+25	Como una cantidad de acciones cuyo valor final está garantizado por el porcentaje de salario utilizado para calcular el premio.
+26	El porcentaje del salario sirve como referencia para calcular el premio IRRP, pero no garantiza su valor futuro. Este dependerá del valor de las acciones.
+26	Continuar
+27	No es la respuesta
+27	El IRRP se otorga como opciones de coste cero, no como un pago fijo en efectivo. Su valor futuro puede variar.
+27	Volver a intentarlo
+28	Mis opciones IRRP se consolidaron hace cinco meses. Estoy pensando esperar a que suba el precio de las acciones.
+28	2/3
+28	Pero ¿no tienes una fecha límite para ejercerlas?
+28	¿Qué debería hacer Mateo para evitar perder sus opciones?
+28	Esperar al vencimiento para que EquatePlus convierta automáticamente sus opciones en acciones.
+28	Sí, aunque pensé que podía dejarlas pendientes y decidir más adelante.
+28	Esperar hasta que aumente el precio de las acciones, ya que las opciones consolidadas no caducan.
+28	Ejercer sus opciones antes de que finalicen los seis meses, aunque decida conservar las acciones resultantes.
+29	Mateo debe ejercer sus opciones dentro de los 6 meses posteriores al vesting. Puede conservar las acciones resultantes si desea mantener su inversión, pero lo importante es no dejar vencer el plazo porque sino las opciones IRRP caducan.
+30	Recuerda que consolidar las opciones no significa que puedan permanecer sin ejercer indefinidamente. Revisa qué sucede al finalizar el plazo del IRRP.
+31	3/3
+31	Ya puedo ejercer mis opciones IRRP. Me gustaría conservar las acciones porque creo que podrían aumentar de valor.
+31	¿Qué debería considerar Lucía antes de ejercer sus opciones?
+31	¿Y qué pasaría con los impuestos si decides no venderlas?
+31	Que conservar las acciones evita cualquier impuesto hasta el momento de venderlas.
+31	Pensé que solo tendría que pagar impuestos cuando venda mis acciones.
+31	Que los impuestos se generan únicamente cuando recibe dividendos en efectivo.
+31	Que el ejercicio puede generar impuestos incluso si conserva las acciones, según las normas de su país.
+32	El ejercicio de opciones puede generar obligaciones tributarias incluso si decides conservar las acciones. Su tratamiento depende de las normas fiscales aplicables en cada país.
+33	Revisa en qué momento puede producirse el principal evento fiscal y si es necesario vender las acciones para que exista una obligación tributaria.
+34	¡Felicidades! Llegaste a la meta.
+34	Has completado los cuatro niveles de la ruta IRRP y obtenido tu insignia final.
+34	¡Ya estás listo para tomar decisiones más informadas sobre tu premio IRRP!
