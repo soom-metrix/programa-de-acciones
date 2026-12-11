@@ -140,14 +140,9 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
   <header><h2>Module comments</h2><button id="drClose">Close ✕</button></header>
   <div class="tools">
     <select id="fFilt" aria-label="Filter"><option value="all">All</option><option value="open">Open</option><option value="done">Resolved</option><option value="es">Spanish only</option><option value="en">English only</option></select>
-    <button class="pri" id="bCsv">⬇ CSV</button>
-    <button id="bJson">⬇ JSON</button>
-    <button id="bCopy">Copy</button>
-    <button id="bImp">Import…</button>
   </div>
   <div id="sync" class="sync"></div>
   <div id="clist"></div>
-  <input type="file" id="fImp" accept=".json,application/json" hidden>
 </aside>
 
 <div id="guideBg" hidden></div>
@@ -159,7 +154,7 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
     <div class="st"><b>1. Choose the module</b><p>The two modules are at the top: M1 (PSP Route) and M2 (IRRP Route).</p></div>
     <div class="st"><b>2. Comment</b><p>With comment mode on, click anywhere on a slide or its text to leave a note.</p></div>
     <div class="st"><b>3. Select an area</b><p>Drag over the image to select a region: a screenshot is saved with your comment.</p></div>
-    <div class="st"><b>4. Send your notes</b><p>Comments are sent to the shared Google Sheet automatically. In “Comments” you can also export to CSV or JSON, copy them, or open each one as a GitHub issue.</p></div>
+    <div class="st"><b>4. Your notes are saved</b><p>Your comments are saved automatically to the shared sheet. In “Comments” you can see them all and open each one as a GitHub issue.</p></div>
   </div>
   <p class="tips"><b>Hidden slides:</b> in M2, some slides are marked with a yellow band. They are hidden in M2 because they repeat M1 content in the route, but employees who choose that route will see them.</p>
   <div class="go"><button id="gdGo">Start</button></div>
@@ -436,32 +431,6 @@ $("#clist").onclick = e => {
   setTimeout(() => document.querySelectorAll(`.pin[data-id="${c.id}"],.regbox[data-id="${c.id}"]`).forEach(p => { p.classList.remove("flash"); void p.offsetWidth; p.classList.add("flash"); }), 500);
 };
 $("#fFilt").onchange = renderList;
-function rowsForExport() {
-  return comments.filter(c => !c.parent).map(c => ({
-    module: c.mod, slide: c.slide, side: c.side, author: c.author || "", date: c.ts, status: c.resolved ? "resolved" : "open", comment: c.text,
-    replies: comments.filter(r => r.parent === c.id).map(r => `${r.author || "Anonymous"}: ${r.text}`).join(" | ")
-  })).sort((a, b) => a.module.localeCompare(b.module) || a.slide - b.slide);
-}
-function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); }
-$("#bCsv").onclick = () => {
-  const rows = rowsForExport(); if (!rows.length) { toast("No comments yet"); return; }
-  const keys = Object.keys(rows[0]); const q = v => '"' + String(v).replace(/"/g, '""') + '"';
-  download("comments_share_plans_review.csv", "﻿" + [keys.join(","), ...rows.map(r => keys.map(k => q(r[k])).join(","))].join("\n"), "text/csv;charset=utf-8");
-};
-$("#bJson").onclick = () => download("comments_share_plans_review.json", JSON.stringify(comments, null, 1), "application/json");
-$("#bCopy").onclick = () => {
-  const t = rowsForExport().map(r => `[${r.module}] Slide ${r.slide} (${r.side}) — ${r.author}: ${r.comment}${r.replies ? "\n   ↳ " + r.replies : ""}`).join("\n");
-  if (!t) { toast("No comments yet"); return; }
-  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Copied to clipboard"), () => { prompt("Copy the text:", t); });
-};
-$("#bImp").onclick = () => $("#fImp").click();
-$("#fImp").onchange = e => {
-  const f = e.target.files[0]; if (!f) return;
-  f.text().then(t => { const arr = JSON.parse(t); let k = 0; arr.forEach(c => { if (c && c.id && !comments.some(x => x.id === c.id)) { comments.push(c); k++; } }); save(); drawPins(); updateCount(); renderList(); sheetResync(); toast(k + " comments imported"); })
-    .catch(() => toast("Invalid file"));
-  e.target.value = "";
-};
-
 /* ===== Barra ===== */
 $("#cmBtn").onclick = () => { const on = $("#app").classList.toggle("cm"); $("#cmBtn").classList.toggle("on", on); closePop(); };
 $("#drBtn").onclick = () => { renderList(); $("#drawer").classList.toggle("open"); };
