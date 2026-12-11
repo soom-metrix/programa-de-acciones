@@ -1,0 +1,506 @@
+2	Selecciona tu idioma / Select your language
+2	Elige el idioma en el que deseas llevar este curso para disfrutar de una experiencia personalizada.
+2	Choose the language you'd like to take this course in for a personalized experience.
+2	Español
+2	English
+3	Tu ruta desde la asignación hasta las acciones
+3	¿Sabías que tu vínculo con Inchcape puede ir más allá de tu trabajo diario?
+3	Inicio
+4	Navegación del curso
+4	Tu progreso
+4	25%
+4	Retroceder / Avanzar
+4	Pausa
+4	Play
+4	Menú
+4	Glosario
+4	Subtítulo
+4	Idioma
+5	Consulta los términos clave de los programas de acciones de Inchcape cuando lo necesites.
+5	Plan de Acciones por Desempeño. Programa cuyo resultado de consolidación depende del cumplimiento de métricas de desempeño de Inchcape.
+5	PSP
+5	Plan de Reclutamiento y Retención. Programa selectivo de premios en acciones, sujeto a las condiciones individuales de cada otorgamiento.
+5	IRRP
+5	Pequeña participación en la propiedad de Inchcape. Su valor puede aumentar o disminuir.
+5	Acción
+5	Derecho a recibir acciones en el futuro sin pagar un precio de ejercicio, sujeto a las condiciones del premio.
+5	Coste cero
+6	El momento en que se confirma cuántas de tus opciones se han consolidado y quedan disponibles para ser ejercidas, si se cumplieron las condiciones del plan.
+6	Vesting/ Consolidación
+6	La acción de convertir tus opciones consolidadas en acciones reales. Es el paso que sigue al vesting y tiene un plazo límite.
+6	Ejercicio
+6	Si Inchcape paga dividendos a sus accionistas durante el periodo de tu premio, el plan puede acumularte opciones adicionales equivalentes a ese valor. Estas opciones siguen las mismas condiciones que tu premio original.
+6	Dividendo equivalente
+6	Precio de Adjudicación del Titular
+6	El precio de referencia de las acciones en el momento en que se te otorgó el premio.
+7	Reducción o cancelación de tu premio antes del vesting, si el Comité de Remuneraciones determina que ocurrió un evento que lo justifica. No es automático: la empresa evalúa cada caso. Recuperación de acciones o su equivalente en efectivo después de que ya fueron entregadas, en situaciones excepcionales. Puede aplicarse tras el ejercicio si se descubren problemas previos.
+7	Malus & Clawback
+7	Empleado que sale de la empresa por causas aceptadas por el plan: enfermedad grave, despido sin causa justificada, jubilación u otras causas aprobadas. Sus opciones no se cancelan automáticamente.
+7	Good Leaver
+7	Empleado que sale por renuncia voluntaria o despido por causa justificada (conducta). Sus opciones se cancelan.
+7	Bad Leaver
+8	Bienvenido/a al curso
+8	¡Hola! Soy [1]Renata,[/1] tu copiloto, y te acompañaré durante este recorrido.
+9	[1]Estos premios tienen[/1]condiciones y plazos específicos.[1] Por eso, es importante comprender[/1]cómo funcionan, cuándo podrías recibir las acciones y qué opciones tendrás
+9	[1]En[/1]Inchcape[1] contamos con programas que[/1]reconocen[1] a determinados[/1]colaboradores mediante premios vinculados a las acciones de la compañía.
+9	llegado ese momento.
+9	Durante este recorrido conoceremos los aspectos clave de tu programa para que puedas tomar decisiones informadas.
+10	Una acción
+10	es una pequeña parte de propiedad de una empresa.
+10	Para entender estos programas, primero debemos tener claro [1]qué es una acción.[/1]
+10	Puede aumentar
+10	Su valor puede cambiar con el tiempo.
+10	Puede disminuir
+10	Clave
+10	Recibir un premio en acciones no significa tener las acciones disponibles de inmediato.
+10	Premio otorgado
+10	Condiciones y plazos
+10	Acciones disponibles
+11	Tu misión:
+11	navegar el recorrido de tu premio en acciones y tomar decisiones informadas.
+11	Nivel 4
+11	Nivel 1
+11	Nivel 2
+11	Nivel 3
+11	Test Drive “Pon en práctica tus decisiones”
+11	Conoce tu programa
+11	Ponte en marcha
+11	Prepárate para decidir
+11	Tienes información importante sobre tu premio en acciones.
+12	Elige tu programa
+12	Individual Recruitment and Retention Plan
+12	Performance Share Plan
+12	Haz clic en las tarjetas para conocer en qué consiste cada programa y elige el que te corresponde
+13	Ruta PSP
+13	– Plan de Acciones por Desempeño
+13	¿En qué consiste?
+13	¿A quién aplica?
+13	¿De qué depende?
+13	¿Durante cuánto tiempo?
+13	Es un programa que permite a
+13	Esta selección la hace la empresa basándose en tu rol, nivel y contribución al negocio (no es un programa al que puedas postularte ni solicitarlo). Si estás aquí, este curso te explica cómo funciona tu premio y qué decisiones tendrás que tomar en el camino.
+13	Del cumplimiento de 4 métricas de desempeño de la compañía.
+13	Se evalúa durante 3 años.
+13	[1]colaboradores elegibles de Banda 4 en adelante[/1]recibir premios en acciones vinculados al desempeño de Inchcape.
+13	Ingresar a Ruta PSP
+14	Ruta IRRP
+14	– Plan de Reclutamiento y Retención
+14	[1]Cualquier nivel[/1]. se suele utilizar para talentos de alto potencial o emergentes, así como para colegas clave para el negocio o contrataciones estratégicas. Ser nominado no implica una aprobación inmediata al premio.
+14	Es un programa selectivo de premios en acciones orientado a atraer, reconocer y retener talento clave. [1]Puede aplicarse a colaboradores de cualquier nivel.[/1]
+14	De las condiciones individuales del otorgamiento.
+14	Según el período definido para cada premio, habitualmente de un año.
+14	Ingresar a Ruta IRRP
+15	Estás por ingresar a la
+15	Ruta XX
+15	¿Estás seguro/a de tu decisión?
+15	Sí, continuar
+15	Volver a elegir
+16	RUTA PSP
+18	Nivel 1: Conoce tu programa
+18	Ya estamos en la [1]ruta PSP.[/1]Comencemos por entender cómo se determina tu premio, su relación con tu salario y cómo el desempeño de Inchcape influye en el proceso.
+19	¿Cómo se determina el tamaño del premio?
+19	El tamaño inicial se calcula con dos elementos:
+19	Porcentaje según banda
+19	Salario base
+19	Tamaño inicial de premio
+19	Otorgado como opciones de coste cero
+19	La cantidad de opciones que finalmente se consolide dependerá del desempeño de la empresa durante 3 años.
+20	En un plan de acciones tradicional, el empleado compra las acciones pagando un precio de ejercicio. En tu programa, Inchcape te las entrega sin que tengas que pagar nada — de ahí el nombre "coste cero". El único coste que puede aplicarse es el impuesto en el momento del ejercicio, según la legislación de tu país.
+20	coste cero
+21	Métricas de desempeño
+21	Durante 3 años, el desempeño de Inchcape se evalúa con [1]cuatro métricas:[/1]
+21	40%
+21	20%
+21	EPS
+21	ROCE
+21	TSR
+21	FCF
+21	Beneficio por Acción
+21	Retorno sobre el Capital Empleado
+21	Retorno Total al Accionista
+21	Flujo de Caja Libre
+21	Mide cuánto beneficio genera Inchcape por cada acción.
+21	Mide cuánto efectivo real genera el negocio.
+21	Mide con qué eficiencia el negocio genera beneficio a partir del capital invertido.
+21	Mide el retorno entregado a los accionistas en relación con empresas comparables.
+21	Cada métrica mide un aspecto diferente del negocio y contribuye al resultado final.
+22	Selecciona las partes señaladas del vehículo.
+23	40% del PSP
+23	EPS · Beneficio por Acción
+23	Mide el beneficio ajustado que genera Inchcape por cada acción en circulación.
+23	Beneficio ajustado después de impuestos
+23	EPS =
+23	N° promedio de acciones en circulación
+23	Para el cálculo se utiliza el beneficio ajustado después de impuestos, excluyendo partidas únicas o no recurrentes.
+24	Revisa cómo cambia el EPS cuando aumenta el beneficio, manteniendo el mismo número de acciones.
+24	Ejemplo
+24	Situación inicial
+24	Si aumenta el beneficio
+24	Beneficio ajustado
+24	$500 millones
+24	$700 millones
+24	Acciones en circulación
+24	500 millones EPS
+24	$1.00 por acción
+24	$1.40 por acción
+24	Se suman los resultados del EPS de los tres años y se comparan con los objetivos establecidos para determinar la consolidación de este componente.
+24	¿Cómo se evalúa en mi premio PSP?
+25	¡Muy bien! Selecciona otra parte del vehículo.
+26	20% del PSP
+26	ROCE · Retorno sobre el Capital Empleado
+26	Indica qué tan eficientemente Inchcape utiliza el capital invertido en el negocio para generar beneficio operativo.
+26	Beneficio operativo
+26	Para el PSP se considera el promedio de los tres años.
+26	ROCE =
+26	Capital empleado
+26	¿Qué incluye el capital empleado?
+26	•Salas de exposición y talleres •Empresas adquiridas
+26	•Inventarios •Cuentas por cobrar y capital de trabajo
+27	Inversión inicial
+27	Si se invierte más
+27	$100 millones
+27	$150 millones
+27	$25 millones Resultado ROCE
+27	$30 millones Resultado ROCE
+27	Por cada dólar de capital empleado, Inchcape genera $0.25 de beneficio operativo
+27	El beneficio aumenta $5 millones, pero el capital crece $50 millones. Como el capital aumenta proporcionalmente más, el ROCE disminuye.
+29	TSR · Retorno Total al Accionista
+29	Muestra el retorno total entregado a los accionistas a través del crecimiento del precio de la acción y los dividendos.
+29	Precio de cierre - Precio de apertura + Dividendos reinvertidos
+29	TSR =
+29	Precio de apertura
+29	Se considera desde los planes de 2026.
+30	Retorno de una inversión
+30	— 3 años —
+30	Dividendos recibidos
+30	$10
+30	$120
+30	Valor final
+30	$100
+30	Inversión
+30	[1]TSR =[/1]($120 − $100 + $10) ÷ $100 [2]TSR = 30%[/2]
+31	¿Cómo influye el TSR en mi premio?
+31	1. Comparación con otras empresas
+31	2. Posición en el ranking
+31	Su posición determina cuánto se consolida.
+31	El TSR de Inchcape se compara con el de aproximadamente 100 empresas del índice FTSE 51-150 (excluyendo inmobiliario y servicios financieros).
+31	< P50
+31	0% de consolidación
+31	P50
+31	Umbral de consolidación
+31	P50–P75
+31	Consolidación creciente
+31	100% de consolidación
+31	≥ P75
+33	FCF · Flujo de Caja Libre
+33	Mide cuánto efectivo genera el negocio después de financiar sus operaciones e inversiones.
+33	FCF % =
+33	X 100
+33	Beneficio después de impuestos (PAT)
+34	¿Cuánto beneficio se convierte en efectivo?
+34	Beneficio después de impuestos
+34	Necesidades de efectivo
+34	•Instalaciones y equipos •Inventarios y capital de trabajo
+34	•Intereses •Impuestos
+34	•Arrendamientos
+34	Flujo de caja libre
+34	$60 M ÷ $100 M × 100
+34	$60 millones
+34	FCF = 60%
+34	Por cada $1 de beneficio $0.60 de flujo de caja libre
+35	¡Muy bien! Ya conoces las cuatro métricas que se utilizan para evaluar el desempeño de Inchcape en el PSP.
+36	A
+36	MINI DRIVE TEST 1
+36	B
+36	Una concesionaria mantiene su beneficio operativo, pero logra utilizar menos capital para operar.
+36	C
+36	¿Qué métrica refleja directamente esta mejora?
+36	D
+36	Hemos llegado al primer punto de control.
+36	[1]¡Pon a prueba lo aprendido![/1] Selecciona tu respuesta para completar el primer nivel.
+37	¡Muy bien!
+37	El ROCE relaciona el beneficio operativo con el capital empleado. Mantener el beneficio utilizando menos capital mejora esta métrica.
+38	Inténtalo nuevamente.
+38	La situación se centra en el capital necesario para generar beneficio operativo. Revisa qué métrica relaciona ambos elementos.
+39	¡Felicidades! Has completado el Nivel 1.
+39	En el siguiente nivel conocerás las etapas de tu premio y qué sucede desde su otorgamiento hasta que puedes ejercerlo.
+39	Ir a nivel 2
+41	Nivel 2: Ponte en marcha
+41	¿Qué etapas atraviesa tu premio?
+41	01
+41	02
+41	03
+41	04
+41	Otorgamiento
+41	Vesting
+41	Resultado del ejercicio
+41	Recibes opciones de coste cero que te dan derecho a recibir acciones en el futuro, sujeto a condiciones.
+41	Tus opciones pueden consolidarse al cumplirse las condiciones del programa.
+41	Puedes recibir dinero en efectivo o conservar tus acciones, según la alternativa elegida.
+41	Utilizas tus opciones consolidadas para recibir acciones.
+41	Da clic a cada una para conocer de qué tratan.
+41	¡Muy bien! Ahora vayamos a profundizar.
+42	4. RESULTADO DEL EJERCICIO
+42	1. OTORGAMIENTO
+42	2. VESTING
+42	3. EJERCICIO
+42	Selecciona cada etapa para descubrir qué ocurre.
+43	[1]Otorgamiento:[/1]Recibes opciones
+43	En el PSP, recibes un premio en forma de opciones de coste cero.
+43	Estas opciones te dan el derecho a recibir acciones en el futuro, siempre que se cumplan las condiciones del programa.
+43	Colaborador/a
+43	Premio PSP otorgado
+43	Premio otorgado ≠ acciones disponibles
+43	Opciones otorgada
+44	Opción de coste cero
+44	Representa una participación en la propiedad de Inchcape.
+44	Derecho a recibir acciones en el futuro, sujeto a condiciones.
+44	Girar tarjeta
+45	No es una acción que ya posees.
+45	Puedes conservarla o venderla.
+45	No puedes vender la opción.
+45	Su valor puede subir o bajar.
+45	No otorga derechos de voto en las juntas de accionistas.
+45	Puedes recibir dividendos si Inchcape los distribuye.
+45	Volver al frente
+46	[1]Vesting:[/1]Tus opciones pueden consolidarse al cumplirse las condiciones.
+46	Recibes las notificaciones
+46	Consultas tus opciones
+46	Decides qué hacer
+46	Se procesan los impuestos
+46	1
+46	2
+46	3
+46	4
+46	Aproximadamente 10 días antes, Reward te envía un correo con:
+46	Ejercer y vender
+46	En EquatePlus, tus opciones consolidadas quedan disponibles para ejercicio.
+46	Ejercer y conservar
+46	Fecha de vesting Resultado del PSP Opciones disponibles Plazo de ejercicio Cómo acceder a EquatePlus.
+46	[1]Tienes[/1]12 meses
+46	desde la fecha de vesting para ejercer tus opciones.
+46	La cantidad refleja tu otorgamiento original, los equivalentes de dividendos acumulados y el resultado del vesting.
+46	El tratamiento fiscal depende de tu país.
+46	Si no realizas ninguna acción, se ejercerán automáticamente al finalizar ese plazo y conservarás las acciones resultantes.
+46	EquatePlus también te notificará.
+47	¿Qué sucede al ejercer?
+47	Tienes opciones consolidadas
+47	Están disponibles para ejercicio en EquatePlus.
+47	Ejerces tus opciones
+47	Utilizas tu derecho a recibir acciones (sin pagar un precio de compra por ellas).
+47	El resultado depende de tu elección
+48	Ejercer y vender (Cash)
+48	Ejercer y conservar (Shares)
+48	Recibes el importe correspondiente a la venta en tu cuenta bancaria.
+48	Mantienes las acciones y pasas a tener una participación en Inchcape.
+48	Puedes recibir dividendos si se distribuyen y cumples las condiciones.
+48	No conservas las acciones vendidas.
+48	Clic aquí para explorar los dividendos
+49	¿Y mis dividendos?
+49	[1]¡Ten en cuenta![/1] Lo que puedes recibir depende del estado de tu premio:
+49	Opciones consolidadas sin ejercer
+49	Opciones sin consolidar
+49	Acciones conservadas
+49	Si Inchcape distribuye dividendos, puedes acumular equivalentes en forma de opciones adicionales, sujetas a las condiciones del premio.
+49	Puedes recibir dividendos en efectivo si Inchcape los distribuye y cumples las condiciones correspondientes.
+49	No recibes dividendos ni equivalentes de dividendos durante este período.
+49	¡Entendido!
+50	¿Cuándo ocurre cada etapa de tu PSP?
+50	Inicio del desempeño
+50	Otorgamiento de opciones
+50	Fin del periodo de desempeño
+50	(Enero 1) Comienza la evaluación del desempeño de Inchcape según las 4 métricas PSP.
+50	(Diciembre 31) Concluye el período de 3 años. Sus resultados permiten determinar el resultado de consolidación.
+50	(Mayo) Las opciones que se consolidan quedan disponibles para ejercicio (ventana de 12 meses).
+50	(Mayo) Se otorgan las opciones de coste cero del premio PSP.
+50	Año 1
+50	Año 2
+50	Año 3
+50	Año 4
+50	Evaluación de 3 años de desempeño
+50	[1]¡Ten en cuenta![/1] Si no realizas ninguna acción durante los 12 meses posteriores al vesting, tus opciones PSP se ejercerán automáticamente y conservarás las acciones resultantes.
+50	Desde enero del año 1 hasta diciembre del año 3
+51	¡Atención!
+51	Aunque el período de desempeño comienza el 1 de enero del Año 1, el otorgamiento formal de tus opciones ocurre en mayo de ese mismo año. Esto significa que la evaluación del desempeño ya está en curso cuando recibes oficialmente tu premio.
+52	MINI DRIVE TEST 2
+52	¡Excelente! Ya conoces el recorrido de tu premio. Cuando te sientas listo o lista, dale clic al botón.
+52	Comenzar
+53	Lee las tarjetas y relaciona cada una con la etapa del PSP correspondiente
+53	EquatePlus muestra que tienes opciones disponibles para ejercicio, pero aún no posees acciones.
+53	Inchcape anuncia una distribución de dividendos. Como ya posees acciones, podrías recibir un pago.
+53	Inchcape te ha concedido un premio PSP. Sin embargo, todavía deben cumplirse las condiciones de desempeño.
+53	Ingresas a EquatePlus y utilizas tus opciones consolidadas para recibir las acciones correspondientes.
+53	Impuestos
+55	En el siguiente nivel descubrirás qué alternativas tienes al ejercer tus opciones y qué debes considerar antes de decidir.
+55	Ir a nivel 3
+57	Nivel 3: Prepárate para decidir
+57	Tus opciones PSP ya están consolidadas.
+57	Ahora tienes dos alternativas:
+57	Conservar
+57	Vender
+57	Ya sabes cómo funciona tu premio PSP y cuándo puedes ejercer tus opciones. Ahora es momento de conocer las alternativas disponibles.
+58	En EquatePlus, tus opciones se convierten en acciones y estas se venden al precio de mercado.
+58	5
+58	El importe neto se abona en tu cuenta bancaria registrada.
+58	Las acciones se venden al precio de mercado del día del ejercicio.
+58	Seleccionas
+58	Tus opciones se convierten [1]en acciones.[/1]
+58	La operación se liquida en [1]T+2:[/1]dos días hábiles.
+58	Ejercer y vender[1].[/1]
+58	El importe final puede verse afectado por los impuestos aplicables y la conversión de moneda.
+59	Recibes las acciones correspondientes a tus opciones consolidadas.
+59	Al conservar tus acciones:
+59	El valor puede aumentar o disminuir con el mercado.
+59	Puedes recibir dividendos futuros si Inchcape los distribuye y cumples las condiciones.
+59	Donde corresponda,
+59	[1]Las acciones restantes pasan a tu[/1]Cuenta de Compra de Acciones en EquatePlus.
+59	Tus opciones se convierten en acciones.
+59	se venden las acciones necesarias para cubrir impuestos
+59	Puedes venderlas posteriormente.
+59	Ejercer y conservar.
+59	El ejercicio puede generar impuestos aunque no vendas las acciones.
+60	[1]Pero Renata,[/1]¿y si solo quiero vender una parte?
+60	Sí se puede, pero hay que tener en cuenta lo siguiente…
+60	[1]Después:[/1] puedes vender algunas acciones y conservar el resto.
+60	[1]Primero:[/1] ejerces todas tus opciones consolidadas.
+60	Una vez que las acciones están en tu Cuenta de Compra de Acciones en EquatePlus.
+60	No puedes ejercer solo una parte de ellas.
+60	Imagina que recibes 100 acciones
+60	Vendes: 40 [1]acciones[/1]
+60	Conservas: 60 [1]acciones[/1]
+60	Ejemplo simplificado, sin considerar acciones que pudieran destinarse a cubrir impuestos.
+61	Antes de decidir, hay algo importante que debes conocer…
+61	¿En qué momentos pueden aplicarse impuestos?
+61	[1]Al[/1][2]ejercer[/2][1] tus opciones[/1]Puede aplicarse impuesto sobre la renta del trabajo y seguridad social, según tu país, sobre el valor de mercado de las acciones recibidas.
+61	Al [1]vender[/1]tus acciones posteriormente
+61	Puede aplicarse impuesto sobre las ganancias de capital, según la diferencia entre el valor de venta y el valor al ejercicio, conforme a las normas locales.
+61	Ver ejemplo +
+61	[1]Al recibir[/1][2]dividendos[/2]Los dividendos en efectivo también pueden estar sujetos a los impuestos.
+61	[1]Recuerda:[/1] el principal evento fiscal generalmente ocurre al ejercer, incluso si decides conservar tus acciones.
+62	Impuestos al [1]ejercer[/1] tus opciones
+62	£10
+62	500
+62	Valor de mercado por acción
+62	Acciones recibidas
+62	£5,000
+62	Valor imponible en el momento del ejercicio
+62	Sobre este importe se calcula el impuesto correspondiente
+62	según la normativa fiscal aplicable.
+62	Este ejemplo es únicamente ilustrativo. El impuesto real dependerá de tu situación fiscal individual y de la legislación aplicable.
+62	Entendido
+63	¿Quién gestiona los impuestos?
+63	•En algunos países, los impuestos se retienen mediante la nómina.
+63	•En otros, el colaborador debe declararlos y pagarlos directamente.
+63	Para conocer tus obligaciones personales, consulta a un asesor fiscal independiente.
+64	Si decides vender, ¿sabes cuánto recibirás y en qué [1]moneda?[/1]
+64	Quiero averiguarlo
+65	Las acciones de Inchcape cotizan en la Bolsa de Londres (LSE) en libras esterlinas (GBP)
+65	Liquidación en GBP
+65	Conversión de moneda
+65	Precio de mercado
+65	Importe neto
+65	Es el monto final que recibirás en tu cuenta bancaria, considerando las deducciones aplicables (por ejemplo, impuestos).
+65	Determina el valor de venta de tus acciones.
+65	La operación se liquida en libras esterlinas.
+65	Depende de las condiciones de EquatePlus y del banco receptor.
+65	El valor final puede verse afectado por el precio de mercado, la conversión de moneda y los impuestos aplicables.
+66	Antes de tomar una decisión, revisa este checklist…
+66	La mejor preparación es contar con información clara antes de actuar.
+66	¿Conozco mi [1]plazo de 12 meses para ejercer[/1] y que si no lo hago estos se ejercerán automáticamente?
+66	¿Tengo [1]actualizados mis datos[/1]de contacto y bancarios en [1]EquatePlus?[/1]
+66	[1]¿Comprendo cómo funcionan las[/1]alternativas de vender y conservar?
+66	¿Conozco las posibles [1]obligaciones fiscales[/1] de mi país?
+66	[1]¿He considerado la[/1]variación del precio de las acciones y mis necesidades financieras?
+66	¿Mi país permite conservar acciones de una empresa cotizada en Reino Unido?
+66	*Si tienes dudas sobre si tu país permite conservar acciones de una empresa cotizada en el Reino Unido, consulta a Shares Admin o a un asesor fiscal local antes de tomar una decisión.
+67	MINI DRIVE TEST 3
+67	Ejercer solo las opciones necesarias para obtener dinero y dejar las demás sin ejercer.
+67	Han pasado cuatro meses desde el vesting y tus opciones PSP están disponibles para ejercicio.
+67	Ejercer todas las opciones consolidadas, recibir las acciones y luego vender una parte y conservar el resto.
+67	Quieres obtener algo de dinero ahora, pero también conservar acciones porque consideras que su valor podría aumentar en el futuro.
+67	Sabes que pueden aplicarse impuestos y que el precio de las acciones puede variar. [1]¿Qué camino debes tomar?[/1]
+67	Esperar hasta el final de los 12 meses para que el sistema venda automáticamente las acciones.
+67	¡Pon a prueba lo aprendido!
+67	Lee atentamente la situación y elige cómo continuar tu recorrido.
+68	¡Buena decisión!
+68	Debes ejercer todas tus opciones consolidadas juntas. Una vez que posees las acciones, puedes vender algunas y conservar las demás.
+69	Recuerda que ejercer opciones y vender acciones son dos procesos distintos. Piensa en qué momento puedes decidir cuántas acciones conservar o vender.
+70	¡Felicidades! Has completado el Nivel 3.
+70	Estás a un paso de completar tu recorrido… En el siguiente nivel pondrás a prueba todo lo aprendido. ¡Vamos por el último reto!
+70	Ir a nivel 4
+72	Nivel 4: Test Drive “Pon en práctica tus decisiones”
+72	Test Drive
+72	Pon en práctica tus decisiones
+72	Iniciar
+73	Antes de llegar a la meta, revisa estas alertas:
+73	Salida de Inchcape
+73	Malus y Clawback
+73	Cambio de control
+74	[1]Si dejas Inchcape antes del vesting, podrías perder tu premio.[/1]Sin embargo, ciertas circunstancias reconocidas como [1]Good Leaver[/1] pueden permitir conservar una parte, según las normas del plan. En casos [1]Bad Leaver[/1], el premio puede caducar.
+74	[1]•Good Leaver:[/1] Tus opciones no se cancelan automáticamente. Incluye: enfermedad grave o discapacidad, terminación sin causa justificada, jubilación, fallecimiento, u otras causas aprobadas por el Comité de Remuneraciones. [1]•Bad Leaver:[/1] Tus opciones se cancelan. Incluye: renuncia voluntaria, terminación por causa justificada (conducta, rendimiento) Si tienes dudas sobre tu situación, consulta a Shares Admin ante cualquier duda.
+75	Antes del vesting, el Comité puede reducir o cancelar un premio ante determinadas circunstancias, como:
+75	• Declaración indebida de resultados • financieros • Conducta grave inapropiada • Daño reputacional significativo • Fallo corporativo o incumplimiento grave de obligaciones • Evaluación errónea del nivel de rendimiento (el premio otorgado fue mayor al que correspondía según el desempeño real) • Derecho de apelación de 14 días (el empleado tiene 14 días hábiles para apelar una decisión de Malus o Clawback ante el Comité de Remuneración)
+75	Asimismo, después del vesting o del ejercicio, Inchcape podría recuperar el valor recibido cuando así lo establezcan las normas del plan.
+76	Si Inchcape es adquirida, podrían aplicarse disposiciones especiales.
+76	El tratamiento dependerá de la operación y de las normas del plan.
+76	*Los participantes recibirán orientación si ocurre tal evento.
+76	Empezar desafío
+77	Desde hace unos meses tengo acciones de Inchcape. Escuché que la empresa podría distribuir dividendos.
+77	1/3
+77	¿Qué debería tener en cuenta Carlos
+77	sobre los dividendos de sus
+77	¡Qué bien! ¿Eso significa que recibirás un pago adicional por tus acciones?
+77	acciones?
+77	Que recibirá dividendos cada año, independientemente de los resultados o decisiones de Inchcape.
+77	Que podría recibir dividendos en efectivo si Inchcape los distribuye y cumple las condiciones correspondientes.
+77	Que los dividendos se entregarán como nuevas opciones PSP, aunque ya posea acciones.
+78	Si Inchcape distribuye dividendos, Carlos podría recibirlos en efectivo por sus acciones. A diferencia de los equivalentes de dividendos, estos no se acumulan como opciones adicionales.
+78	Continuar
+79	No es la respuesta
+79	Tener acciones no garantiza recibir dividendos. Solo podrías recibirlos si Inchcape decide distribuirlos y cumples las condiciones.
+79	Volver a intentarlo
+80	2/3
+80	Mis opciones PSP se consolidaron hace 11 meses. Todavía no he hecho nada.
+80	¿Y qué ocurrirá si termina el plazo?
+80	¿Qué debería aclararle su compañero?
+80	Que las opciones PSP caducarán si no las ejerce antes de los 12 meses.
+80	Supongo que venderán mis acciones y recibiré el dinero automáticamente.
+80	Que EquatePlus venderá automáticamente las acciones y transferirá el importe a su cuenta bancaria.
+80	Que, al terminar los 12 meses sin actuar, las opciones se ejercerán automáticamente y conservará las acciones resultantes.
+81	Si Lucía no actúa durante los 12 meses posteriores al vesting, sus opciones se ejercerán automáticamente y conservará las acciones resultantes. Esto no equivale a una venta.
+82	El ejercicio y la venta son procesos diferentes.
+82	Revisa qué ocurre cuando finaliza el plazo y vuelve a intentarlo.
+83	3/3
+83	¡Las acciones de Inchcape aumentaron de valor durante los tres años del PSP! Pensé que eso significaba un buen resultado en TSR.
+83	¿Qué información necesitan para
+83	interpretar el resultado de TSR en el
+83	PSP?
+83	Sí, aunque otras empresas del grupo de referencia también tuvieron buenos resultados.
+83	El retorno total de Inchcape, incluidos los dividendos, y su posición frente a las empresas del grupo de referencia.
+83	Entonces, ¿cómo sabemos si el TSR realmente contribuyó al vesting de nuestro premio?
+83	El crecimiento del precio de las acciones de Inchcape durante los tres años, porque un resultado positivo garantiza el cumplimiento de TSR.
+83	El retorno total de Inchcape y el resultado de EPS, porque ambas métricas determinan conjuntamente el cumplimiento de TSR.
+84	El TSR considera el precio de las acciones y los dividendos, pero su resultado depende de cómo se desempeña Inchcape frente a las empresas de referencia.
+85	No basta con que las acciones aumenten de valor. Recuerda que el TSR también considera los dividendos y compara el desempeño de Inchcape con otras empresas.
+86	¡Felicidades! Llegaste a la meta.
+86	Has completado los cuatro niveles de la ruta PSP y obtenido tu insignia final.
+86	¡Ya estás listo para tomar decisiones más informadas sobre tu premio PSP!
+87	Si necesitas ayuda:
+87	Shares Admin
+87	Centro de Contacto CPU de EquatePlus
+87	Consultas sobre tu plan
+87	Soporte de plataforma
+87	Para acceso a la cuenta, contraseñas y autenticación, navegación, orientación para transacciones y problemas técnicos.
+87	Para dudas sobre tu premio, normas y elegibilidad, resultados de vesting, actualización de información personal y casos complejos que requieran escalamiento.
+87	Ver números de contacto
+87	Internacional Australia Nueva Zelanda Suiza Reino Unido Estados Unidos
+87	+41 (0) 844 00 44 55 +61 (0) 3 9415 4291 +64 9488 8744 +41 (0) 844 00 44 55 +44 (0) 370 702 0189 +1 781 575 4534
+87	sharesadmin@inchcape.com
+87	Ir a la página
+88	Importante, verifica antes del vesting que tu cuenta de EquatePlus esté activa y que tus datos bancarios y de contacto estén actualizados. Si tienes problemas de acceso, contacta a Shares Admin con antelación.
+89	¡Descarga tu infografía!
+90	Has finalizado la Ruta PSP
+90	¿Qué quieres hacer ahora?
+90	Conocer la Ruta IRRP
+90	Finalizar mi recorrido
+91	Has completado el curso.

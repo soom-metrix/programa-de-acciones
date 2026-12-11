@@ -1,0 +1,506 @@
+1	=
+2	=
+3	=
+4	=
+5	=
+6	Your journey from grant to shares
+7	Did you know your connection with Inchcape can go beyond your day-to-day work?
+8	Start
+9	Course navigation
+10	Your progress
+11	=
+12	Back / Next
+13	Pause
+14	Play
+15	Menu
+16	Glossary
+17	Subtitles
+18	Language
+19	Look up the key terms of Inchcape's share plans whenever you need them.
+20	Performance Share Plan. A plan whose vesting outcome depends on meeting Inchcape's performance metrics.
+21	=
+22	Recruitment and Retention Plan. A selective share award plan, subject to the individual conditions of each grant.
+23	=
+24	A small stake in the ownership of Inchcape. Its value can go up or down.
+25	Share
+26	The right to receive shares in the future without paying an exercise price, subject to the conditions of the award.
+27	Nil-cost
+28	The point at which it is confirmed how many of your options have vested and are available to exercise, if the plan conditions were met.
+29	Vesting
+30	The act of converting your vested options into actual shares. It is the step that follows vesting and has a deadline.
+31	Exercise
+32	If Inchcape pays dividends to its shareholders during your award period, the plan may grant you additional options equivalent to that value. These options follow the same conditions as your original award.
+33	Dividend equivalent
+34	Holder's Award Price
+35	The reference share price at the time your award was granted.
+36	Reduction or cancellation of your award before vesting, if the Remuneration Committee determines that an event occurred that justifies it. It is not automatic: the company assesses each case. Recovery of shares, or their cash equivalent, after they have been delivered, in exceptional situations. It may apply after exercise if earlier issues come to light.
+37	=
+38	An employee who leaves the company for reasons accepted by the plan: serious illness, dismissal without cause, retirement or other approved reasons. Their options are not automatically cancelled.
+39	=
+40	An employee who leaves through voluntary resignation or dismissal for cause (conduct). Their options are cancelled.
+41	=
+42	Welcome to the course
+43	Hi! I'm [1]Renata,[/1] your co-pilot, and I'll be with you throughout this journey.
+44	[1]These awards have[/1] specific conditions and timeframes.[1] That's why it's important to understand[/1] how they work, when you could receive the shares and what choices you will have
+45	[1]At[/1] Inchcape[1], we have plans that[/1] recognise[1] certain[/1] employees through awards linked to the company's shares.
+46	when that time comes.
+47	Along this journey, we'll explore the key aspects of your plan so you can make informed decisions.
+48	A share
+49	is a small part of the ownership of a company.
+50	To understand these plans, we first need to be clear on [1]what a share is.[/1]
+51	It can go up
+52	Its value can change over time.
+53	It can go down
+54	Key point
+55	Receiving a share award does not mean the shares are available to you straight away.
+56	Award granted
+57	Conditions and timeframes
+58	Shares available
+59	Your mission:
+60	navigate your share award journey and make informed decisions.
+61	Level 4
+62	Level 1
+63	Level 2
+64	Level 3
+65	Test Drive “Put your decisions into practice”
+66	Know your plan
+67	Get moving
+68	Get ready to decide
+69	You have important information about your share award.
+70	Choose your plan
+71	=
+72	=
+73	Click the cards to learn what each plan involves and choose the one that applies to you
+74	PSP Route
+75	– Performance Share Plan
+76	What is it?
+77	Who does it apply to?
+78	What drives it?
+79	For how long?
+80	It is a plan that allows
+81	The company makes this selection based on your role, level and contribution to the business (it is not a plan you can apply or ask for). If you are here, this course explains how your award works and the decisions you will need to make along the way.
+82	On meeting 4 company performance metrics.
+83	It is assessed over 3 years.
+84	[1]eligible employees in Band 4 and above[/1] to receive share awards linked to Inchcape's performance.
+85	Enter PSP Route
+86	IRRP Route
+87	– Recruitment and Retention Plan
+88	[1]Any level[/1]. It is usually used for high-potential or emerging talent, as well as for colleagues who are key to the business or strategic hires. Being nominated does not mean the award is approved immediately.
+89	It is a selective share award plan designed to attract, recognise and retain key talent. [1]It can apply to employees at any level.[/1]
+90	On the individual conditions of the grant.
+91	According to the period set for each award, usually one year.
+92	Enter IRRP Route
+93	You are about to enter the
+94	XX Route
+95	Are you sure of your choice?
+96	Yes, continue
+97	Choose again
+98	PSP ROUTE
+99	Level 1: Know your plan
+100	We're now on the [1]PSP route.[/1] Let's start by understanding how your award is determined, how it relates to your salary and how Inchcape's performance influences the process.
+101	How is the size of the award determined?
+102	The initial size is calculated using two elements:
+103	Percentage based on band
+104	Base salary
+105	Initial award size
+106	Granted as options at nil cost
+107	The number of options that finally vest will depend on the company's performance over 3 years.
+108	In a traditional share plan, the employee buys the shares by paying an exercise price. In your plan, Inchcape gives them to you without you having to pay anything — hence the name "nil-cost". The only cost that may apply is tax at the time of exercise, according to the laws of your country.
+109	nil cost
+110	Performance metrics
+111	Over 3 years, Inchcape's performance is assessed using [1]  four metrics:  [/1]
+112	=
+113	=
+114	=
+115	=
+116	=
+117	=
+118	Earnings per Share
+119	Return on Capital Employed
+120	Total Shareholder Return
+121	Free Cash Flow
+122	Measures how much profit Inchcape generates for each share.
+123	Measures how much real cash the business generates.
+124	Measures how efficiently the business generates profit from the capital invested.
+125	Measures the return delivered to shareholders compared with peer companies.
+126	Each metric measures a different aspect of the business and contributes to the final result.
+127	Select the highlighted parts of the vehicle.
+128	40% of the PSP
+129	EPS · Earnings per Share
+130	Measures the adjusted profit Inchcape generates for each share in issue.
+131	Adjusted profit after tax
+132	=
+133	Average number of shares in issue
+134	The calculation uses adjusted profit after tax, excluding one-off or non-recurring items.
+135	See how EPS changes when profit increases while the number of shares stays the same.
+136	Example
+137	Starting point
+138	If profit increases
+139	Adjusted profit
+140	$500 million
+141	$700 million
+142	Shares in issue
+143	500 million EPS
+144	$1.00 per share
+145	$1.40 per share
+146	The EPS results for the three years are added together and compared with the set targets to determine how much of this component vests.
+147	How is it assessed in my PSP award?
+148	Well done! Select another part of the vehicle.
+149	20% of the PSP
+150	ROCE · Return on Capital Employed
+151	Shows how efficiently Inchcape uses the capital invested in the business to generate operating profit.
+152	Operating profit
+153	For the PSP, the three-year average is used.
+154	=
+155	Capital employed
+156	What does capital employed include?
+157	•Showrooms and workshops\n•Acquired businesses
+158	•Inventories\n•Receivables and working capital
+159	Initial investment
+160	If more is invested
+161	$100 million
+162	$150 million
+163	$25 million\nROCE result
+164	$30 million\nROCE result
+165	For every dollar of capital employed, Inchcape generates $0.25 of operating profit
+166	Profit rises by $5 million, but capital grows by $50 million. Because capital increases proportionally more, ROCE goes down.
+167	TSR · Total Shareholder Return
+168	Shows the total return delivered to shareholders through share price growth and dividends.
+169	Closing price - Opening price + Reinvested dividends
+170	=
+171	Opening price
+172	Applies from the 2026 plans onwards.
+173	Return on an investment
+174	— 3 years —
+175	Dividends received
+176	=
+177	=
+178	Final value
+179	=
+180	Investment
+181	=
+182	How does TSR affect my award?
+183	1. Comparison with other companies
+184	2. Position in the ranking
+185	Its position determines how much vests.
+186	Inchcape's TSR is compared with that of around 100 companies in the FTSE 51-150 index (excluding real estate and financial services).
+187	=
+188	0% vesting
+189	=
+190	Vesting threshold
+191	=
+192	Increasing vesting
+193	100% vesting
+194	=
+195	FCF · Free Cash Flow
+196	Measures how much cash the business generates after funding its operations and investments.
+197	=
+198	=
+199	Profit after tax (PAT)
+200	How much profit is turned into cash?
+201	Profit after tax
+202	Cash needs
+203	•Facilities and equipment\n•Inventories and working capital
+204	•Interest\n•Taxes
+205	•Leases
+206	Free cash flow
+207	=
+208	$60 million
+209	=
+210	For every $1 of profit, $0.60 of free cash flow
+211	Well done! You now know the four metrics used to assess Inchcape's performance in the PSP.
+212	=
+213	=
+214	=
+215	A dealership maintains its operating profit but manages to use less capital to operate.
+216	=
+217	Which metric directly reflects this improvement?
+218	=
+219	We've reached the first checkpoint.
+220	[1]Put what you've learned to the test![/1] Select your answer to complete the first level.
+221	Well done!
+222	ROCE relates operating profit to capital employed. Maintaining profit while using less capital improves this metric.
+223	Try again.
+224	The situation focuses on the capital needed to generate operating profit. Check which metric links both elements.
+225	Congratulations! You've completed Level 1.
+226	In the next level, you'll learn the stages of your award and what happens from grant until you can exercise it.
+227	Go to Level 2
+228	Level 2: Get moving
+229	What stages does your award go through?
+230	=
+231	=
+232	=
+233	=
+234	Grant
+235	Vesting
+236	Exercise outcome
+237	You receive nil-cost options that give you the right to receive shares in the future, subject to conditions.
+238	Your options may vest once the plan conditions are met.
+239	You can receive cash or keep your shares, depending on the alternative you choose.
+240	You use your vested options to receive shares.
+241	Click each one to find out what it involves.
+242	Well done! Now let's go deeper.
+243	4. EXERCISE OUTCOME
+244	1. GRANT
+245	2. VESTING
+246	3. EXERCISE
+247	Select each stage to discover what happens.
+248	[1]Grant:[/1] You receive options
+249	In the PSP, you receive an award in the form of nil-cost options.
+250	These options give you the right to receive shares in the future, provided the plan conditions are met.
+251	Employee
+252	PSP award granted
+253	Award granted ≠ shares available
+254	Options granted
+255	Nil-cost option
+256	Represents a stake in the ownership of Inchcape.
+257	The right to receive shares in the future, subject to conditions.
+258	Flip card
+259	It is not a share you already own.
+260	You can keep it or sell it.
+261	You cannot sell the option.
+262	Its value can go up or down.
+263	It does not give voting rights at shareholder meetings.
+264	You can receive dividends if Inchcape pays them.
+265	Back to front
+266	[1]Vesting:[/1] Your options may vest once the conditions are met.
+267	You receive notifications
+268	You check your options
+269	You decide what to do
+270	Taxes are processed
+271	=
+272	=
+273	=
+274	=
+275	About 10 days before, Reward sends you an email with:
+276	Exercise and sell
+277	In EquatePlus, your vested options become available to exercise.
+278	Exercise and hold
+279	Vesting date\nPSP result\nOptions available\nExercise period\nHow to access EquatePlus.
+280	[1]You have[/1] 12 months
+281	from the vesting date to exercise your options.
+282	The number reflects your original grant, accrued dividend equivalents and the vesting result.
+283	Tax treatment depends on your country.
+284	If you take no action, they will be exercised automatically at the end of that period and you will keep the resulting shares.
+285	EquatePlus will also notify you.
+286	What happens when you exercise?
+287	You have vested options
+288	They are available to exercise in EquatePlus.
+289	You exercise your options
+290	You use your right to receive shares (without paying a purchase price for them).
+291	The outcome depends on your choice
+292	Exercise and sell (Cash)
+293	Exercise and hold (Shares)
+294	You receive the proceeds of the sale in your bank account.
+295	You keep the shares and become a shareholder in Inchcape.
+296	You can receive dividends if they are paid and you meet the conditions.
+297	You do not keep the shares sold.
+298	Click here to explore dividends
+299	What about my dividends?
+300	[1]Keep in mind![/1] What you can receive depends on the status of your award:
+301	Vested but unexercised options
+302	Unvested options
+303	Shares held
+304	If Inchcape pays dividends, you may accrue equivalents in the form of additional options, subject to the conditions of the award.
+305	You can receive cash dividends if Inchcape pays them and you meet the relevant conditions.
+306	You do not receive dividends or dividend equivalents during this period.
+307	Got it!
+308	When does each stage of your PSP happen?
+309	Start of performance period
+310	Grant of options
+311	End of performance period
+312	(January 1) Inchcape's performance starts being assessed against the 4 PSP metrics.
+313	(December 31) The 3-year period ends. Its results determine the vesting outcome.
+314	(May) The options that vest become available to exercise (12-month window).
+315	(May) The nil-cost options of the PSP award are granted.
+316	Year 1
+317	Year 2
+318	Year 3
+319	Year 4
+320	3-year performance assessment
+321	[1]Keep in mind![/1] If you take no action during the 12 months after vesting, your PSP options will be exercised automatically and you will keep the resulting shares.
+322	From January of Year 1 to December of Year 3
+323	Attention!
+324	Although the performance period starts on 1 January of Year 1, your options are formally granted in May of that same year. This means the performance assessment is already under way when you officially receive your award.
+325	=
+326	Excellent! You now know your award's journey. When you're ready, click the button.
+327	Start
+328	Read the cards and match each one to the corresponding PSP stage
+329	EquatePlus shows you have options available to exercise, but you do not own shares yet.
+330	Inchcape announces a dividend payment. As you already own shares, you could receive a payment.
+331	Inchcape has granted you a PSP award. However, the performance conditions still need to be met.
+332	You log in to EquatePlus and use your vested options to receive the corresponding shares.
+333	Taxes
+334	In the next level, you'll discover the alternatives you have when exercising your options and what to consider before deciding.
+335	Go to Level 3
+336	Level 3: Get ready to decide
+337	Your PSP options have now vested.
+338	You now have two alternatives:
+339	Hold
+340	Sell
+341	You already know how your PSP award works and when you can exercise your options. Now it's time to learn about the alternatives available.
+342	In EquatePlus, your options are converted into shares and these are sold at the market price.
+343	=
+344	The net amount is paid into your registered bank account.
+345	The shares are sold at the market price on the day of exercise.
+346	You select
+347	Your options are converted [1]into shares.[/1]
+348	The trade settles on [1]T+2:[/1] two business days.
+349	Exercise and sell[1].[/1]
+350	The final amount may be affected by applicable taxes and currency conversion.
+351	You receive the shares corresponding to your vested options.
+352	When you hold your shares:
+353	Their value can go up or down with the market.
+354	You can receive future dividends if Inchcape pays them and you meet the conditions.
+355	Where applicable,
+356	[1]The remaining shares go to your[/1] Share Purchase Account in EquatePlus.
+357	Your options are converted into shares.
+358	the shares needed to cover taxes are sold
+359	You can sell them later.
+360	Exercise and hold.
+361	Exercising can trigger taxes even if you don't sell the shares.
+362	[1]But Renata,[/1] what if I only want to sell part of them?
+363	Yes, you can, but keep the following in mind…
+364	[1]Then:[/1] you can sell some shares and keep the rest.
+365	[1]First:[/1] you exercise all your vested options.
+366	Once the shares are in your Share Purchase Account in EquatePlus.
+367	You cannot exercise only part of them.
+368	Imagine you receive 100 shares
+369	You sell: 40 [1]shares[/1]
+370	You keep: 60 [1]shares[/1]
+371	Simplified example, not taking into account shares that might be used to cover taxes.
+372	Before deciding, there's something important you need to know…
+373	When can taxes apply?
+374	[1]When you[/1] [2]exercise[/2][1] your options[/1]\nIncome tax and social security may apply, depending on your country, on the market value of the shares received.
+375	When you [1]sell[/1] your shares later
+376	Capital gains tax may apply, based on the difference between the sale value and the value at exercise, in line with local rules.
+377	See example +
+378	[1]When you receive[/1] [2]dividends[/2]\nCash dividends may also be subject to tax.
+379	[1]Remember:[/1] the main tax event usually happens at exercise, even if you decide to hold your shares.
+380	Taxes when you [1]exercise[/1] your options
+381	=
+382	=
+383	Market value per share
+384	Shares received
+385	=
+386	Taxable value at the time of exercise
+387	The corresponding tax is calculated on this amount
+388	in line with the applicable tax rules.
+389	This example is for illustration only. The actual tax will depend on your individual tax situation and the applicable legislation.
+390	Got it
+391	Who manages the taxes?
+392	•In some countries, taxes are withheld through payroll.
+393	•In others, the employee must declare and pay them directly.
+394	To understand your personal obligations, consult an independent tax adviser.
+395	If you decide to sell, do you know how much you will receive and in what [1]currency?[/1]
+396	I want to find out
+397	Inchcape shares are listed on the London Stock Exchange (LSE) in pounds sterling (GBP)
+398	Settlement in GBP
+399	Currency conversion
+400	Market price
+401	Net amount
+402	This is the final amount you will receive in your bank account, after applicable deductions (for example, taxes).
+403	Determines the sale value of your shares.
+404	The trade is settled in pounds sterling.
+405	Depends on the terms of EquatePlus and the receiving bank.
+406	The final value may be affected by the market price, currency conversion and applicable taxes.
+407	Before making a decision, go through this checklist…
+408	The best preparation is having clear information before you act.
+409	Do I know my [1]12-month exercise period[/1] and that, if I don't exercise, my options will be exercised automatically?
+410	Are my [1]contact and bank details up to date[/1] in [1]EquatePlus?[/1]
+411	[1]Do I understand how the[/1] sell and hold alternatives work?
+412	Do I know the possible [1]tax obligations[/1] in my country?
+413	[1]Have I considered[/1] changes in the share price and my financial needs?
+414	Does my country allow me to hold shares in a UK-listed company?
+415	*If you are unsure whether your country allows you to hold shares in a UK-listed company, contact Shares Admin or a local tax adviser before making a decision.
+416	=
+417	Exercise only the options needed to get cash and leave the rest unexercised.
+418	Four months have passed since vesting and your PSP options are available to exercise.
+419	Exercise all vested options, receive the shares, then sell some and keep the rest.
+420	You want to get some cash now, but also keep shares because you think their value could rise in the future.
+421	You know taxes may apply and the share price may change. [1]Which path should you take?[/1]
+422	Wait until the end of the 12 months for the system to sell the shares automatically.
+423	Put what you've learned to the test!
+424	Read the situation carefully and choose how to continue your journey.
+425	Good decision!
+426	You must exercise all your vested options together. Once you own the shares, you can sell some and keep the rest.
+427	Remember that exercising options and selling shares are two different processes. Think about when you can decide how many shares to keep or sell.
+428	Congratulations! You've completed Level 3.
+429	You're one step away from completing your journey… In the next level, you'll put everything you've learned to the test. Let's take on the final challenge!
+430	Go to Level 4
+431	Level 4: Test Drive “Put your decisions into practice”
+432	=
+433	Put your decisions into practice
+434	Start
+435	Before reaching the finish line, check these alerts:
+436	Leaving Inchcape
+437	Malus and Clawback
+438	Change of control
+439	[1]If you leave Inchcape before vesting, you could lose your award.[/1] However, certain circumstances recognised as [1]Good Leaver[/1] may allow you to keep part of it, according to the plan rules. In [1]Bad Leaver[/1] cases, the award may lapse.
+440	[1]•Good Leaver:[/1] Your options are not automatically cancelled. Includes: serious illness or disability, termination without cause, retirement, death, or other reasons approved by the Remuneration Committee.\n[1]•Bad Leaver:[/1] Your options are cancelled. Includes: voluntary resignation, termination for cause (conduct, performance).\nIf you have any questions about your situation, contact Shares Admin.
+441	Before vesting, the Committee may reduce or cancel an award in certain circumstances, such as:
+442	• Misstatement of financial results\n• Serious misconduct\n• Significant reputational damage\n• Corporate failure or serious breach of obligations\n• Error in assessing the level of performance (the award granted was higher than it should have been based on actual performance)\n• 14-day right of appeal (the employee has 14 business days to appeal a Malus or Clawback decision to the Remuneration Committee)
+443	In addition, after vesting or exercise, Inchcape could recover the value received where the plan rules provide for it.
+444	If Inchcape is acquired, special provisions could apply.
+445	The treatment will depend on the transaction and the plan rules.
+446	*Participants will receive guidance if such an event occurs.
+447	Start challenge
+448	I've owned Inchcape shares for a few months. I heard the company might pay dividends.
+449	=
+450	What should Carlos keep in mind
+451	about the dividends on his
+452	Great! Does that mean you'll get an extra payment for your shares?
+453	shares?
+454	That he will receive dividends every year, regardless of Inchcape's results or decisions.
+455	That he could receive cash dividends if Inchcape pays them and he meets the relevant conditions.
+456	That the dividends will be delivered as new PSP options, even though he already owns shares.
+457	If Inchcape pays dividends, Carlos could receive them in cash for his shares. Unlike dividend equivalents, they do not accrue as additional options.
+458	Continue
+459	That's not the answer
+460	Owning shares doesn't guarantee receiving dividends. You could only receive them if Inchcape decides to pay them and you meet the conditions.
+461	Try again
+462	=
+463	My PSP options vested 11 months ago. I still haven't done anything.
+464	And what happens when the period ends?
+465	What should her colleague clarify?
+466	That her PSP options will lapse if she does not exercise them within 12 months.
+467	I guess they'll sell my shares and I'll get the money automatically.
+468	That EquatePlus will automatically sell the shares and transfer the proceeds to her bank account.
+469	That, if the 12 months end without her taking action, the options will be exercised automatically and she will keep the resulting shares.
+470	If Lucía takes no action during the 12 months after vesting, her options will be exercised automatically and she will keep the resulting shares. This is not the same as a sale.
+471	Exercising and selling are different processes.
+472	Check what happens when the period ends and try again.
+473	=
+474	Inchcape shares rose in value over the three years of the PSP! I thought that meant a good TSR result.
+475	What information do they need to
+476	interpret the TSR result in the PSP?
+477	
+478	Yes, although other companies in the peer group also performed well.
+479	Inchcape's total return, including dividends, and its position compared with the companies in the peer group.
+480	So how do we know whether TSR actually contributed to the vesting of our award?
+481	Growth in Inchcape's share price over the three years, because a positive result guarantees the TSR condition is met.
+482	Inchcape's total return and the EPS result, because both metrics jointly determine whether the TSR condition is met.
+483	TSR takes into account the share price and dividends, but its result depends on how Inchcape performs against the peer companies.
+484	It's not enough for the shares to rise in value. Remember that TSR also considers dividends and compares Inchcape's performance with other companies.
+485	Congratulations! You've reached the finish line.
+486	You've completed all four levels of the PSP route and earned your final badge.
+487	You're now ready to make more informed decisions about your PSP award!
+488	If you need help:
+489	=
+490	EquatePlus CPU Contact Centre
+491	Questions about your plan
+492	Platform support
+493	For account access, passwords and authentication, navigation, transaction guidance and technical issues.
+494	For questions about your award, rules and eligibility, vesting results, updating personal information and complex cases that need escalation.
+495	See contact numbers
+496	International\nAustralia\nNew Zealand\nSwitzerland\nUnited Kingdom\nUnited States
+497	=
+498	=
+499	Go to the site
+500	Important: before vesting, check that your EquatePlus account is active and that your bank and contact details are up to date. If you have access issues, contact Shares Admin in advance.
+501	Download your infographic!
+502	You've completed the PSP Route
+503	What would you like to do now?
+504	Explore the IRRP Route
+505	End my journey
+506	You've completed the course.
