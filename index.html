@@ -75,6 +75,8 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
 .pop .shot,.ci .shot{display:block;max-width:100%;border:1px solid var(--line);border-radius:6px;margin:4px 0 6px;background:#fff}
 .pop .shot{max-height:150px;object-fit:contain}
 .ci .shot{max-height:90px}
+.sync{font:12px system-ui,sans-serif;color:#555;padding:6px 14px 8px;border-bottom:1px solid var(--line)}
+.sync.ok::before{content:"● ";color:#1a8f4a}.sync.off::before{content:"● ";color:#c0392b}
 .rp{margin:8px 0 0 10px;padding:6px 9px;border-left:3px solid var(--line);font-size:13px;background:rgba(127,127,127,.06);border-radius:0 8px 8px 0}
 .rp .rh{color:var(--muted);font-size:12px}
 .rp .rt{white-space:pre-wrap;margin-top:2px}
@@ -143,6 +145,7 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
     <button id="bCopy">Copy</button>
     <button id="bImp">Import…</button>
   </div>
+  <div id="sync" class="sync"></div>
   <div id="clist"></div>
   <input type="file" id="fImp" accept=".json,application/json" hidden>
 </aside>
@@ -156,9 +159,9 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
     <div class="st"><b>1. Choose the module</b><p>The two modules are at the top: M1 (PSP Route) and M2 (IRRP Route).</p></div>
     <div class="st"><b>2. Comment</b><p>With comment mode on, click anywhere on a slide or its text to leave a note.</p></div>
     <div class="st"><b>3. Select an area</b><p>Drag over the image to select a region: a screenshot is saved with your comment.</p></div>
-    <div class="st"><b>4. Send your notes</b><p>In “Comments” you can export to CSV or JSON, copy them, or open each one as a GitHub issue.</p></div>
+    <div class="st"><b>4. Send your notes</b><p>Comments are sent to the shared Google Sheet automatically. In “Comments” you can also export to CSV or JSON, copy them, or open each one as a GitHub issue.</p></div>
   </div>
-  <p class="tips"><b>Hidden slides:</b> in M2, some slides are marked with a yellow band. They are hidden in M2 because they repeat M1 content in the route, but employees who choose that route will see them.<br><b>Important:</b> comments are saved only in this browser. Before closing, export them and send them.</p>
+  <p class="tips"><b>Hidden slides:</b> in M2, some slides are marked with a yellow band. They are hidden in M2 because they repeat M1 content in the route, but employees who choose that route will see them.<br><b>Shared comments:</b> every comment, reply and screenshot is saved automatically to the shared Google Sheet, so all reviewers see the same notes. Export is still available as a backup.</p>
   <div class="go"><button id="gdGo">Start</button></div>
 </div>
 <div id="toast"></div>
@@ -169,6 +172,8 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
 /* ===== Configuración ===== */
 const STORE_KEY = "programa-acciones-review-v1";
 const REPO = "soom-metrix/programa-de-acciones";
+const SHEET_URL = "https://script.google.com/macros/s/AKfycbwHgAQbqO2FUNn2MHCW15pZHDbne7Hd8QcYMn43JV6YS8EuV_1j4_vFuG9lF_z-T9EYSw/exec";
+const SHEET_TOKEN = "psp-irrp-2026-Wd4Lm8Qx2";
 const HIDDEN_NOTE = {
   es: "Slide oculto en el M2: se duplica con el M1 en la ruta, pero el colaborador que elija esta ruta sí lo verá.",
   en: "Hidden slide in M2: it duplicates M1 in the route, but employees who choose this route will see it."
@@ -183,6 +188,51 @@ let author = "";
 try { const st = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); comments = st.comments || []; author = st.author || ""; } catch (e) {}
 try { const h = location.hash.match(/^#(m\d)/); if (h && MODS.some(m => m.id === h[1])) cur = h[1]; } catch (e) {}
 function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify({ comments, author })); } catch (e) { toast("Could not save in this browser. Please export your comments."); } }
+/* ===== Google Sheet sync ===== */
+let sent = {}; try { sent = JSON.parse(localStorage.getItem(STORE_KEY + "-sent") || "{}"); } catch (e) {}
+const sig = c => [c.text, !!c.resolved, c.author || ""].join("|");
+function markSent(c) { sent[c.id] = sig(c); try { localStorage.setItem(STORE_KEY + "-sent", JSON.stringify(sent)); } catch (e) {} }
+const shotSrc = u => String(u || "").replace(/^https:\/\/drive\.google\.com\/uc\?export=view&id=([\w-]+).*$/, "https://drive.google.com/thumbnail?id=$1&sz=w1000");
+function syncStatus(ok, msg) { const el = $("#sync"); if (!el) return; el.className = "sync " + (ok ? "ok" : "off"); el.textContent = msg; }
+async function sheetSend(obj) {
+  const body = JSON.stringify(Object.assign({ token: SHEET_TOKEN, source: "page" }, obj));
+  const opt = { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body };
+  try { const r = await fetch(SHEET_URL, opt); const j = await r.json(); return !!j.ok; }
+  catch (e) { try { await fetch(SHEET_URL, Object.assign({ mode: "no-cors" }, opt)); return true; } catch (e2) { return false; } }
+}
+async function sheetPost(c) {
+  if (!SHEET_URL) return false;
+  const d = { id: c.id, mod: c.mod, slide: c.slide, side: c.side, author: c.author || "", parent: c.parent || "", text: c.text, resolved: !!c.resolved, ts: c.ts };
+  ["x", "y", "rx", "ry", "rw", "rh"].forEach(k => { if (c[k] != null) d[k] = c[k]; });
+  if (!(c.id in sent) && c.shot && String(c.shot).startsWith("data:")) d.shot = c.shot;
+  const ok = await sheetSend(d);
+  if (ok) markSent(c); else syncStatus(false, "Could not reach the shared Google Sheet. Comments are kept in this browser and will be sent later.");
+  return ok;
+}
+async function sheetDelete(id) { if (!SHEET_URL) return; const ok = await sheetSend({ action: "delete", id }); if (ok) { delete sent[id]; try { localStorage.setItem(STORE_KEY + "-sent", JSON.stringify(sent)); } catch (e) {} } }
+async function sheetResync() { if (!SHEET_URL) return; for (const c of comments.slice()) if (sent[c.id] !== sig(c)) await sheetPost(c); }
+let pulling = false;
+async function sheetPull() {
+  if (!SHEET_URL || pulling) return; pulling = true;
+  try {
+    const r = await fetch(SHEET_URL + "?action=list&token=" + encodeURIComponent(SHEET_TOKEN));
+    const j = await r.json(); if (!j.ok) throw 0;
+    const remote = new Map(j.comments.map(c => [c.id, c]));
+    // drop comments deleted by others (only those already sent)
+    comments = comments.filter(c => remote.has(c.id) || !(c.id in sent));
+    remote.forEach((rc, id) => {
+      const lc = comments.find(c => c.id === id);
+      if (!lc) { comments.push(rc); sent[id] = sig(rc); return; }
+      if (sent[id] === sig(lc)) { lc.text = rc.text; lc.resolved = !!rc.resolved; lc.author = rc.author; sent[id] = sig(lc); }
+      if (rc.shot && !(lc.shot && String(lc.shot).startsWith("data:"))) lc.shot = rc.shot;
+    });
+    try { localStorage.setItem(STORE_KEY + "-sent", JSON.stringify(sent)); } catch (e) {}
+    try { localStorage.setItem(STORE_KEY, JSON.stringify({ comments, author })); } catch (e) {}
+    if (!pop) drawPins(); updateCount(); renderList();
+    syncStatus(true, `Connected to the shared Google Sheet · ${j.comments.filter(c => !c.parent).length} comment(s) across all reviewers.`);
+  } catch (e) { syncStatus(false, "Could not reach the shared Google Sheet. Comments are kept in this browser."); }
+  pulling = false;
+}
 function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 2600); }
 const mod = () => MODS.find(m => m.id === cur);
 const slideOf = n => mod().slides.find(s => s.n === n);
@@ -274,7 +324,8 @@ function openNew(cardEl, x, y, cx, cy, reg) {
     author = pop.querySelector("#pAuth").value.trim();
     const c = { id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), mod: cur, slide: n, side, x: +x.toFixed(2), y: +y.toFixed(2), text, author, ts: new Date().toISOString(), resolved: false };
     if (reg) Object.assign(c, { shot: reg.shot, rx: reg.rx, ry: reg.ry, rw: reg.rw, rh: reg.rh });
-    comments.push(c); save(); closePop(); drawPins(); updateCount(); renderList(); toast("Comment saved");
+    comments.push(c); save(); closePop(); drawPins(); updateCount(); renderList();
+    if (SHEET_URL) { toast("Saving to the shared sheet…"); sheetPost(c).then(ok => toast(ok ? "Comment saved to the shared sheet" : "Saved in this browser (sheet unreachable)")); } else toast("Comment saved");
   };
 }
 function openView(id, cx, cy) {
@@ -283,19 +334,19 @@ function openView(id, cx, cy) {
   const reps = comments.filter(r => r.parent === id);
   pop = document.createElement("div"); pop.className = "pop";
   pop.innerHTML = `<div class="meta">Slide ${c.slide} · ${c.side === "es" ? "Spanish" : "English"} · ${esc(c.author || "Anonymous")} · ${new Date(c.ts).toLocaleString()}</div>
-    ${c.shot ? `<img class="shot" src="${c.shot}" alt="">` : ""}
+    ${c.shot ? `<img class="shot" src="${esc(shotSrc(c.shot))}" alt="">` : ""}
     <div class="body">${esc(c.text)}</div>
     ${reps.map(r => `<div class="rp"><div class="rh">${esc(r.author || "Anonymous")} · ${new Date(r.ts).toLocaleString()}</div><div class="rt">${esc(r.text)}</div></div>`).join("")}
     <label>Reply</label><textarea id="vRep" style="min-height:56px" placeholder="Write a reply…"></textarea>
     <div class="acts"><button class="dng" id="vDel">Delete</button><button id="vRes">${c.resolved ? "Reopen" : "Mark resolved"}</button><button class="pri" id="vSend">Reply</button></div>`;
   placePop(cx, cy);
-  pop.querySelector("#vDel").onclick = () => { if (!confirm("Delete this comment?")) return; comments = comments.filter(k => k.id !== id && k.parent !== id); save(); closePop(); drawPins(); updateCount(); renderList(); };
-  pop.querySelector("#vRes").onclick = () => { c.resolved = !c.resolved; save(); closePop(); drawPins(); updateCount(); renderList(); };
+  pop.querySelector("#vDel").onclick = () => { if (!confirm("Delete this comment?")) return; const gone = comments.filter(k => k.id === id || k.parent === id).map(k => k.id); comments = comments.filter(k => k.id !== id && k.parent !== id); save(); gone.forEach(sheetDelete); closePop(); drawPins(); updateCount(); renderList(); };
+  pop.querySelector("#vRes").onclick = () => { c.resolved = !c.resolved; save(); sheetPost(c); closePop(); drawPins(); updateCount(); renderList(); };
   pop.querySelector("#vSend").onclick = () => {
     const t = pop.querySelector("#vRep").value.trim(); if (!t) return;
     if (!author) author = prompt("Your name:") || "";
-    comments.push({ id: "r" + Date.now().toString(36), parent: id, mod: c.mod, slide: c.slide, side: c.side, text: t, author, ts: new Date().toISOString() });
-    save(); openView(id, cx, cy); renderList();
+    const rc = { id: "r" + Date.now().toString(36), parent: id, mod: c.mod, slide: c.slide, side: c.side, text: t, author, ts: new Date().toISOString() };
+    comments.push(rc); save(); sheetPost(rc); openView(id, cx, cy); renderList();
   };
 }
 
@@ -370,7 +421,7 @@ function renderList() {
     const nrep = comments.filter(r => r.parent === c.id).length;
     return `<div class="ci${c.resolved ? " done" : ""}" data-id="${c.id}">
       <div class="t"><b>#${all.indexOf(c) + 1}</b><span>Slide ${c.slide}</span><span>${c.side === "es" ? "Spanish" : "English"}</span><span>${esc(c.author || "Anonymous")}</span>${c.resolved ? "<span>✔ resolved</span>" : ""}${nrep ? `<span>${nrep} replies</span>` : ""}</div>
-      ${c.shot ? `<img class="shot" src="${c.shot}" alt="">` : ""}
+      ${c.shot ? `<img class="shot" src="${esc(shotSrc(c.shot))}" alt="">` : ""}
       <div class="x">${esc(c.text)}</div>
       <a class="gh" href="${issueUrl(c)}" target="_blank" rel="noopener">Save to GitHub as an issue ↗</a>
     </div>`;
@@ -406,7 +457,7 @@ $("#bCopy").onclick = () => {
 $("#bImp").onclick = () => $("#fImp").click();
 $("#fImp").onchange = e => {
   const f = e.target.files[0]; if (!f) return;
-  f.text().then(t => { const arr = JSON.parse(t); let k = 0; arr.forEach(c => { if (c && c.id && !comments.some(x => x.id === c.id)) { comments.push(c); k++; } }); save(); drawPins(); updateCount(); renderList(); toast(k + " comments imported"); })
+  f.text().then(t => { const arr = JSON.parse(t); let k = 0; arr.forEach(c => { if (c && c.id && !comments.some(x => x.id === c.id)) { comments.push(c); k++; } }); save(); drawPins(); updateCount(); renderList(); sheetResync(); toast(k + " comments imported"); })
     .catch(() => toast("Invalid file"));
   e.target.value = "";
 };
@@ -436,6 +487,8 @@ buildMods(); render(); renderList();
 try { const h = location.hash.match(/^#(m\d)-s(\d+)/); if (h) setTimeout(() => goSlide(+h[2]), 200); } catch (e) {}
 let seenGuide = false; try { seenGuide = !!localStorage.getItem(STORE_KEY + "-guide"); } catch (e) {}
 if (!seenGuide) openGuide();
+if (SHEET_URL) { syncStatus(true, "Connecting to the shared Google Sheet…"); sheetResync().then(sheetPull); setInterval(sheetPull, 30000); }
+else syncStatus(false, "Comments are saved in this browser only.");
 </script>
 </body>
 </html>
