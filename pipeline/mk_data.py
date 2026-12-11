@@ -12,7 +12,12 @@ TR['Nivel 4: Test Drive “Toma el control”'] = 'Level 4: Test Drive “Take c
 for m in MODS:
     f = f"{site}/data_{m['id']}.json"
     m['slides'] = json.load(open(f)) if os.path.exists(f) else []
+    import time
+    V = time.strftime('%Y%m%d%H%M')
     for s in m['slides']:
+        for key in ('es_img', 'en_img'):
+            if s.get(key):
+                s[key] = s[key].split('?')[0] + '?v=' + V
         if s.get('section'):
             s['section'] = TR.get(s['section'], s['section'])
 open(f'{site}/data.js', 'w').write('/* Generado por mk_data.py: no editar a mano */\nconst DATA = ' + json.dumps({'modules': MODS}, ensure_ascii=False) + ';\n')
