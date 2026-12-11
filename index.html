@@ -158,20 +158,20 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
     <div class="st"><b>3. Select an area</b><p>Drag over the image to select a region: a screenshot is saved with your comment.</p></div>
     <div class="st"><b>4. Send your notes</b><p>In “Comments” you can export to CSV or JSON, copy them, or open each one as a GitHub issue.</p></div>
   </div>
-  <p class="tips"><b>Hidden slides:</b> in M2, some slides are marked with a yellow band. They are hidden in the PowerPoint because they repeat M1 content in the route, but employees who choose that route will see them.<br><b>Important:</b> comments are saved only in this browser. Before closing, export them and send them.</p>
+  <p class="tips"><b>Hidden slides:</b> in M2, some slides are marked with a yellow band. They are hidden in M2 because they repeat M1 content in the route, but employees who choose that route will see them.<br><b>Important:</b> comments are saved only in this browser. Before closing, export them and send them.</p>
   <div class="go"><button id="gdGo">Start</button></div>
 </div>
 <div id="toast"></div>
 
-<script src="data.js?v=202612111249"></script>
+<script src="data.js?v=202612111251"></script>
 <script>
 "use strict";
 /* ===== Configuración ===== */
 const STORE_KEY = "programa-acciones-review-v1";
 const REPO = "soom-metrix/programa-de-acciones";
 const HIDDEN_NOTE = {
-  es: "Slide oculto en el PPT del M2: se duplica con el M1 en la ruta, pero el colaborador que elija esta ruta sí lo verá.",
-  en: "Hidden slide in the M2 PowerPoint: it duplicates M1 in the route, but employees who choose this route will see it."
+  es: "Slide oculto en el M2: se duplica con el M1 en la ruta, pero el colaborador que elija esta ruta sí lo verá.",
+  en: "Hidden slide in M2: it duplicates M1 in the route, but employees who choose this route will see it."
 };
 /* ========================= */
 const $ = s => document.querySelector(s);
