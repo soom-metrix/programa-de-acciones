@@ -113,8 +113,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s13.jpg",
   "en_img": "img/m1/en/s13.jpg",
-  "es": "El PSP está dirigido a colaboradores elegibles de Banda 4 en adelante. Esta selección la hace la empresa basándose en tu rol, nivel y contribución al negocio (no es un programa al que puedas postularte ni solicitarlo).\nEn este programa, el premio se calcula tomando como referencia un porcentaje del salario base y su resultado depende del cumplimiento de cuatro métricas de desempeño de Inchcape. Esto significa que el desempeño de la compañía influye en la cantidad de acciones que finalmente podrías recibir.",
-  "en": "The PSP is aimed at eligible employees in Band 4 and above. The company makes this selection based on your role, level and contribution to the business (you can't apply or ask to join).\nIn this plan, the award is based on a percentage of base salary, and its outcome depends on meeting four Inchcape performance metrics. This means the company's performance influences the number of shares you could finally receive."
+  "es": "El PSP está dirigido a colaboradores elegibles de Banda 4 en adelante. Esta selección la hace la empresa basándose en tu rol, nivel y contribución al negocio (no es un programa al que puedas postularte ni solicitarlo).\nEn este programa, el premio se calcula tomando como referencia un porcentaje del salario base y su resultado depende del cumplimiento de las métricas de desempeño correspondientes a tu otorgamiento. Esto significa que el desempeño de la compañía influye en la cantidad de acciones que finalmente podrías recibir.",
+  "en": "The PSP is aimed at eligible employees in Band 4 and above. The company makes this selection based on your role, level and contribution to the business (you can't apply or ask to join).\nIn this plan, the award is based on a percentage of base salary, and its outcome depends on meeting the performance metrics that apply to your award. This means the company's performance influences the number of shares you could finally receive."
  },
  {
   "n": 14,
@@ -185,8 +185,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s21.jpg",
   "en_img": "img/m1/en/s21.jpg",
-  "es": "",
-  "en": ""
+  "es": "Durante los tres años del período de desempeño, se evalúan distintos indicadores del negocio. Las métricas y sus ponderaciones dependen del año en que se otorgó tu premio.\nSelecciona cada período para conocer cómo se distribuyen.\nAl seleccionar «Antes de 2026»: Para los premios otorgados antes de 2026, se consideran tres métricas: EPS y ROCE, con un peso del 40% cada una, y FCF, con un 20%.",
+  "en": "Over the three years of the performance period, different business measures are assessed. The metrics and their weightings depend on the year your award was granted.\nSelect each period to see how they are weighted.\nWhen “Before 2026” is selected: For awards granted before 2026, three metrics apply: EPS and ROCE, each weighted at 40%, and FCF at 20%."
  },
  {
   "n": 22,
@@ -194,8 +194,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s22.jpg",
   "en_img": "img/m1/en/s22.jpg",
-  "es": "Durante esos 3 años, el desempeño de Inchcape se evalúa mediante cuatro métricas: EPS, que representa el 40% del plan, y ROCE, TSR y FCF, con un 20% cada uno.\nCada métrica mide un aspecto distinto del negocio y contribuye al resultado final de consolidación del premio.",
-  "en": "Over those 3 years, Inchcape's performance is assessed using four metrics: EPS, which accounts for 40% of the plan, and ROCE, TSR and FCF, at 20% each.\nEach metric measures a different aspect of the business and contributes to the final vesting outcome of the award."
+  "es": "Al seleccionar «Desde 2026»: A partir de 2026, se incorpora el TSR como cuarta métrica. El EPS mantiene su peso del 40%, mientras que ROCE, TSR y FCF representan un 20% cada uno.\nUna vez seleccionan ambas: Cada métrica evalúa un aspecto distinto del negocio y contribuye al resultado final de consolidación del premio. Puedes consultar las condiciones específicas de tu otorgamiento en EquatePlus.",
+  "en": "When “From 2026” is selected: From 2026, TSR is added as a fourth metric. EPS keeps its 40% weighting, while ROCE, TSR and FCF account for 20% each.\nOnce both have been selected: Each metric assesses a different aspect of the business and contributes to the final vesting outcome of the award. You can check the specific terms of your award in EquatePlus."
  },
  {
   "n": 23,
@@ -239,8 +239,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s27.jpg",
   "en_img": "img/m1/en/s27.jpg",
-  "es": "El ROCE, o retorno sobre el capital empleado, representa el 20% del PSP.\nEsta métrica mide qué tan eficientemente Inchcape utiliza el capital invertido en sus operaciones para generar beneficio.\nPara calcularlo, se divide el beneficio operativo entre el capital empleado. Además, se considera el promedio obtenido durante los tres años de desempeño.\nEn la operación, decisiones como mejorar la rentabilidad de los talleres, gestionar eficientemente los inventarios o evaluar el retorno de nuevas inversiones contribuyen al resultado.",
-  "en": "ROCE, or return on capital employed, accounts for 20% of the PSP.\nThis metric measures how efficiently Inchcape uses the capital invested in its operations to generate profit.\nTo calculate it, operating profit is divided by capital employed. The average over the three performance years is used.\nIn day-to-day operations, decisions such as improving workshop profitability, managing inventories efficiently or assessing the return on new investments contribute to the result."
+  "es": "El ROCE, o retorno sobre el capital empleado, representa el 40% de los premios otorgados antes de 2026 y el 20% de los otorgados a partir de dicho año.\nEsta métrica mide qué tan eficientemente Inchcape utiliza el capital invertido en sus operaciones para generar beneficio.\nPara calcularlo, se divide el beneficio operativo entre el capital empleado. Además, se considera el promedio obtenido durante los tres años de desempeño.\nEn la operación, decisiones como mejorar la rentabilidad de los talleres, gestionar eficientemente los inventarios o evaluar el retorno de nuevas inversiones contribuyen al resultado.",
+  "en": "ROCE, or return on capital employed, accounts for 40% of awards granted before 2026 and 20% of those granted from that year onwards.\nThis metric measures how efficiently Inchcape uses the capital invested in its operations to generate profit.\nTo calculate it, operating profit is divided by capital employed. The average over the three performance years is used.\nIn day-to-day operations, decisions such as improving workshop profitability, managing inventories efficiently or assessing the return on new investments contribute to the result."
  },
  {
   "n": 28,
@@ -266,8 +266,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s30.jpg",
   "en_img": "img/m1/en/s30.jpg",
-  "es": "El TSR considera dos elementos: cómo cambia el precio de las acciones de Inchcape y los dividendos reinvertidos durante el período.\nPara calcularlo, se suma la variación del precio de la acción y los dividendos, y el resultado se divide entre el precio inicial.\nEste indicador representa el 20% del PSP y se incorpora desde los planes de 2026.",
-  "en": "TSR takes two elements into account: how Inchcape's share price changes and the dividends reinvested during the period.\nTo calculate it, the change in the share price and the dividends are added together, and the result is divided by the starting price.\nThis measure accounts for 20% of the PSP and applies from the 2026 plans onwards."
+  "es": "El TSR se incorpora como métrica de desempeño para los premios PSP otorgados desde 2026, con una ponderación del 20%.\nConsidera dos elementos: cómo cambia el precio de las acciones de Inchcape y los dividendos reinvertidos durante el período.\nPara calcularlo, se suma la variación del precio de la acción y los dividendos, y el resultado se divide entre el precio inicial.\nEste indicador representa el 20% del PSP y se incorpora desde los planes de 2026.",
+  "en": "TSR is included as a performance metric for PSP awards granted from 2026, with a 20% weighting.\nIt takes two elements into account: how Inchcape's share price changes and the dividends reinvested during the period.\nTo calculate it, the change in the share price and the dividends are added together, and the result is divided by the starting price.\nThis measure accounts for 20% of the PSP and applies from the 2026 plans onwards."
  },
  {
   "n": 31,
@@ -320,8 +320,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s36.jpg",
   "en_img": "img/m1/en/s36.jpg",
-  "es": "¡Muy bien! Ya conoces las cuatro métricas que se utilizan para evaluar el desempeño de Inchcape en el PSP. ¡Sigamos!",
-  "en": "Well done! You now know the four metrics used to assess Inchcape's performance in the PSP. Let's keep going!"
+  "es": "¡Muy bien! Ya conoces las métricas que se utilizan para evaluar el desempeño de Inchcape en el PSP.\nRecuerda que su aplicación depende del año en que te fue otorgado.\n¡Sigamos!",
+  "en": "Well done! You now know the metrics used to assess Inchcape's performance in the PSP.\nRemember that which ones apply depends on the year your award was granted.\nLet's keep going!"
  },
  {
   "n": 37,
@@ -455,8 +455,8 @@
   "hidden": false,
   "es_img": "img/m1/es/s51.jpg",
   "en_img": "img/m1/en/s51.jpg",
-  "es": "Antes de finalizar el nivel, ten en cuenta que, en el Plan de Acciones por Desempeño, el período de desempeño comienza el primero de enero del primer año y dura tres años.\nDurante ese tiempo se evalúan las cuatro métricas que conociste en el Nivel 1, aunque el otorgamiento de tus opciones ocurre en mayo del primer año.\nEl período de desempeño termina en diciembre del tercer año. Luego, en mayo del cuarto año, ocurre el vesting.\nDesde ese momento, tienes 12 meses para ejercer tus opciones y convertirlas en acciones. Aunque, al ser PSP, debes saber que pasados los 12 meses, aun si no ejerciste tus opciones, estas se ejercerán automáticamente y conservarás las acciones resultantes.",
-  "en": "Before finishing the level, keep in mind that, in the Performance Share Plan, the performance period starts on the first of January of the first year and lasts three years.\nDuring that time, the four metrics you learned about in Level 1 are assessed, although your options are granted in May of the first year.\nThe performance period ends in December of the third year. Then, in May of the fourth year, vesting takes place.\nFrom that point, you have 12 months to exercise your options and convert them into shares. However, as this is the PSP, you should know that once the 12 months have passed, even if you haven't exercised your options, they will be exercised automatically and you will keep the resulting shares."
+  "es": "Antes de finalizar el nivel, ten en cuenta que, en el Plan de Acciones por Desempeño, el período de desempeño comienza el primero de enero del primer año y dura tres años.\nDurante ese tiempo se evalúan las métricas de desempeño que corresponden a tu otorgamiento, tal como vimos en el Nivel 1. El otorgamiento formal de tus opciones ocurre en mayo del primer año.\nEl período de desempeño termina en diciembre del tercer año. Luego, en mayo del cuarto año, ocurre el vesting.\nDesde ese momento, tienes 12 meses para ejercer tus opciones y convertirlas en acciones. Aunque, al ser PSP, debes saber que pasados los 12 meses, aun si no ejerciste tus opciones, estas se ejercerán automáticamente y conservarás las acciones resultantes.",
+  "en": "Before finishing the level, keep in mind that, in the Performance Share Plan, the performance period starts on the first of January of the first year and lasts three years.\nDuring that time, the performance metrics that apply to your award are assessed, as we saw in Level 1. Your options are formally granted in May of the first year.\nThe performance period ends in December of the third year. Then, in May of the fourth year, vesting takes place.\nFrom that point, you have 12 months to exercise your options and convert them into shares. However, as this is the PSP, you should know that once the 12 months have passed, even if you haven't exercised your options, they will be exercised automatically and you will keep the resulting shares."
  },
  {
   "n": 52,
