@@ -34,7 +34,7 @@
 "section": "Navegación del curso",
 "hidden": true,
 "es": "Conoce los botones para navegar en el curso.",
-"en": "Get to know the buttons for navigating the course.",
+"en": "Take a moment to get to know the course navigation buttons.",
 "from": 4,
 "es_img": "img/m1/es/s04.jpg",
 "en_img": "img/m1/en/s04.jpg"
@@ -84,7 +84,7 @@
 "section": "Bienvenido/a al curso",
 "hidden": true,
 "es": "En Inchcape contamos con programas que reconocen a determinados colaboradores mediante premios vinculados a las acciones de la compañía.\nEstos premios tienen condiciones y plazos específicos. Por eso, es importante comprender cómo funcionan, cuándo podrías recibir las acciones y qué opciones tendrás llegado ese momento.\nDurante este recorrido conoceremos los aspectos clave de tu programa para que puedas tomar decisiones informadas. ¿Estás listo o lista?",
-"en": "At Inchcape, we have plans that recognise certain employees through awards linked to the company's shares.\nThese awards have specific conditions and timeframes. That's why it's important to understand how they work, when you could receive the shares and what choices you will have when that time comes.\nAlong this journey, we'll explore the key aspects of your plan so you can make informed decisions. Are you ready?",
+"en": "At Inchcape, we have plans that recognise selected employees through awards linked to the company's shares.\nThese awards have specific conditions and timeframes. That's why it's important to understand how they work, when you could receive the shares and what choices you will have when that time comes.\nAlong this journey, we'll explore the key aspects of your plan so you can make informed decisions. Are you ready?",
 "from": 9,
 "es_img": "img/m1/es/s09.jpg",
 "en_img": "img/m1/en/s09.jpg"
@@ -124,7 +124,7 @@
 "section": "Elige tu programa",
 "hidden": true,
 "es": "El PSP está dirigido a colaboradores elegibles de Banda 4 en adelante. Esta selección la hace la empresa basándose en tu rol, nivel y contribución al negocio (no es un programa al que puedas postularte ni solicitarlo).\nEn este programa, el premio se calcula tomando como referencia un porcentaje del salario base y su resultado depende del cumplimiento de cuatro métricas de desempeño de Inchcape. Esto significa que el desempeño de la compañía influye en la cantidad de acciones que finalmente podrías recibir.",
-"en": "The PSP is aimed at eligible employees in Band 4 and above. The company makes this selection based on your role, level and contribution to the business (it is not a plan you can apply or ask for).\nIn this plan, the award is calculated using a percentage of base salary as a reference, and its outcome depends on meeting four Inchcape performance metrics. This means the company's performance influences the number of shares you could finally receive.",
+"en": "The PSP is aimed at eligible employees in Band 4 and above. The company makes this selection based on your role, level and contribution to the business (you can't apply or ask to join).\nIn this plan, the award is based on a percentage of base salary, and its outcome depends on meeting four Inchcape performance metrics. This means the company's performance influences the number of shares you could finally receive.",
 "from": 13,
 "es_img": "img/m1/es/s13.jpg",
 "en_img": "img/m1/en/s13.jpg"
@@ -435,7 +435,7 @@
 "section": "Nivel 3: Prepárate para decidir",
 "hidden": true,
 "es": "Si eliges ejercer y vender, EquatePlus convierte tus opciones consolidadas en acciones y las vende al precio de mercado del día del ejercicio. La operación se liquida en T más dos, es decir, dos días hábiles después. Finalmente, recibirás el importe neto en tu cuenta bancaria registrada, considerando las deducciones y conversiones que correspondan.",
-"en": "If you choose exercise and sell, EquatePlus converts your vested options into shares and sells them at the market price on the day of exercise. The trade settles at T plus two, that is, two business days later. Finally, you'll receive the net amount in your registered bank account, after any applicable deductions and conversions.",
+"en": "If you choose exercise and sell, EquatePlus converts your vested options into shares and sells them at the market price on the day of exercise. The trade settles at T+2, meaning two business days later. Finally, you'll receive the net amount in your registered bank account, after any applicable deductions and conversions.",
 "from": 59,
 "es_img": "img/m1/es/s59.jpg",
 "en_img": "img/m1/en/s59.jpg"
@@ -648,7 +648,7 @@
 "section": "Nivel 4: Test Drive “Toma el control”",
 "hidden": false,
 "es": "¡Cuidado! El IRRP se otorga como opciones de coste cero, no como un pago fijo en efectivo. Su valor futuro puede variar.",
-"en": "Careful! The IRRP is granted as nil-cost options, not as a fixed cash payment. Its future value may vary.",
+"en": "Not quite! The IRRP is granted as nil-cost options, not as a fixed cash payment. Its future value may vary.",
 "es_img": "img/m2/es/s68.jpg",
 "en_img": "img/m2/en/s68.jpg"
 },
@@ -675,7 +675,7 @@
 "section": "Nivel 4: Test Drive “Toma el control”",
 "hidden": false,
 "es": "¡Cuidado! Recuerda que consolidar las opciones no significa que puedan permanecer sin ejercer indefinidamente. Revisa qué sucede al finalizar el plazo del IRRP.",
-"en": "Careful! Remember that vesting your options does not mean they can remain unexercised indefinitely. Check what happens when the IRRP period ends.",
+"en": "Not quite! Remember that vesting your options does not mean they can remain unexercised indefinitely. Check what happens when the IRRP period ends.",
 "es_img": "img/m2/es/s71.jpg",
 "en_img": "img/m2/en/s71.jpg"
 },
@@ -702,7 +702,7 @@
 "section": "Nivel 4: Test Drive “Toma el control”",
 "hidden": false,
 "es": "¡Cuidado! Revisa en qué momento puede producirse el principal evento fiscal y si es necesario vender las acciones para que exista una obligación tributaria.",
-"en": "Careful! Check when the main tax event can occur and whether the shares need to be sold for a tax obligation to arise.",
+"en": "Not quite! Check when the main tax event can occur and whether the shares need to be sold for a tax obligation to arise.",
 "es_img": "img/m2/es/s74.jpg",
 "en_img": "img/m2/en/s74.jpg"
 },

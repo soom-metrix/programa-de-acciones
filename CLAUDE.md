@@ -44,4 +44,4 @@ El PDF del M2 no trae los ocultos: su imagen se toma del slide equivalente del M
 - Errores de origen en el M2 (ES): slide 22 dice «de manera individua» (falta la l); slide 33 dice «Premio PSP otorgado» en la ruta IRRP; slide 43 (oculto) dice «Has completado el Nivel 1» al cerrar el Nivel 2 (en la locución); los slides 61-65 del PPT dicen «Test Drive “Toma el control”» pero el diseño usa «Pon en práctica tus decisiones». En inglés se tradujo tal cual el PDF.
 - Error de origen en el slide 76 (ES): la viñeta «Declaración indebida de resultados • financieros» está partida en dos; en inglés se unió.
 - Los comentarios se guardan en el `localStorage` del navegador de cada revisor (GitHub Pages no puede escribir en el repo). Se envían con Exportar/Copiar o como issue (etiqueta `review`).
-- Las traducciones son de IA; no afirmar que fueron revisadas por nativos.
+- Las traducciones son de IA con una pasada de estilo nativo (UK English); no afirmar que fueron revisadas por nativos humanos.

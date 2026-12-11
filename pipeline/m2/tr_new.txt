@@ -1,35 +1,35 @@
 1	IRRP ROUTE
 13	We're now on the [1]IRRP route.[/1] Let's start by understanding how your award is determined, how it relates to your salary and how Inchcape's performance influences the process.
 15	Recruitment and Retention Plan
-16	A selective share award to boost talent.
+16	A selective share award that rewards talent.
 17	Talent
 18	Participation
 19	Term
 20	Recognises employees' talent and potential.
-21	Offers the opportunity to share in the company's value through shares.
+21	Gives you the opportunity to share in the company's value through shares.
 22	Each award has a term of one year.
 23	It is not an automatic or recurring benefit.
 24	Who can receive this award?
 25	Any level of the organisation
-26	Employees at different levels may be considered.
+26	Employees at different levels can be considered.
 27	Selective grant
-28	Takes into account potential, talent and specific business needs.
-29	It does not define your performance
-30	Not receiving it does not mean your contribution is less valuable.
+28	Considers potential, talent and specific business needs.
+29	It's not a measure of your performance
+30	Not receiving it doesn't mean your contribution is any less valuable.
 31	How is an IRRP award granted?
 32	Nomination periods
 33	April
 34	September
 38	Review and approval
-39	Rationale
+39	Justification
 40	Nomination
 41	Each nomination must be properly justified.
-42	Different bodies take part, including the Regional and Global REMCO.
+42	Several bodies are involved, including the Regional and Global REMCO.
 43	The line manager nominates the employee.
 44	A nomination does not guarantee that the award will be granted or automatically renewed.
-46	An award set for you,[1] individually[/1]
+46	An award determined[1] individually for you[/1]
 47	=
-48	of salary (generally)
+48	of salary (typically)
 49	* The amount that applies to you is set when you receive the award.
 50	What do you need for your award to vest?
 51	100% Vesting
@@ -37,64 +37,64 @@
 53	Award vesting
 54	Continued employment and award conditions
 55	*Subject to meeting the conditions that apply to the award.
-57	How long do you need to wait?
+57	How long do you have to wait?
 58	VESTING
 59	GRANT
 60	The award vests
 61	You receive the award
 62	VESTING PERIOD
 63	Typically 1 year
-64	They could increase the vesting percentage of my award, as long as I complete the set period.
-67	You received an IRRP award with a 1-year vesting period. During a meeting, you hear that Inchcape has achieved excellent performance results and that this could benefit those taking part in its share plans. [1]How could those results affect the vesting of your IRRP?[/1]
-68	They do not change the vesting percentage of my IRRP, which depends on meeting the award conditions.
-70	They could allow my award to vest before the expected date, if the results are good enough.
+64	They could increase my award's vesting percentage, as long as I complete the set period.
+67	You received an IRRP award with a 1-year vesting period. During a meeting, you hear that Inchcape has delivered excellent results and that this could benefit participants in its share plans. [1]How could those results affect the vesting of your IRRP?[/1]
+68	They don't change my IRRP vesting percentage, which depends on meeting the award conditions.
+70	They could let my award vest earlier than planned, if the results are strong enough.
 75	The IRRP vests at 100% when the set employment conditions are met. Performance metric results do not determine its vesting.
-77	Think about what determines the vesting of your IRRP: Inchcape's overall results or the specific conditions of your award?
+77	Think about what determines whether your IRRP vests: Inchcape's overall results, or the specific conditions of your award?
 88	[1]Mind the deadline![/1] If you do not exercise your options within 6 months after vesting, they lapse permanently.
 89	*Check your grant letter for the exact dates and deadlines of your award.
 101	In the IRRP, you receive an award in the form of nil-cost options.
 117	Vesting date\nIRRP result\nOptions available\nExercise period\nHow to access EquatePlus.
 118	[1]You have[/1] [2]6 months[/2] from the vesting date to exercise your options before they lapse.
 121	Don't let the deadline pass!
-122	Your goal is to exercise before the deadline. Waiting for the share price to rise can put your award at risk. Options not exercised in time lapse permanently.
+122	Your aim is to exercise before the deadline. Waiting for the share price to rise can put your award at risk: options not exercised in time lapse permanently.
 125	Read the cards and match each one to the corresponding IRRP stage.
 126	You meet the conditions of your award and your options become available to exercise.
 128	Inchcape has granted you an IRRP award in the form of nil-cost options.
 132	Your IRRP options have now vested.
 136	You already know how your IRRP award works and when you can exercise your options. Now it's time to learn about the alternatives available.
 139	[1]Do I know[/1] my 6-month period to exercise my IRRP options[1] and that, if I don't act, they will lapse?[/1]
-148	Five months have passed since vesting and your IRRP options are available to exercise. You want to get some cash now, but also keep shares because you think their value could rise in the future.
+148	Five months have passed since vesting and your IRRP options are available to exercise. You want some cash now, but you'd also like to keep some shares because you think their value could rise.
 150	You know taxes may apply and the share price may change.
 152	Which path should you take?
 156	In the IRRP, you must exercise all your vested options together. You can then sell some shares and keep the rest. You are also acting before the six-month deadline.
 157	Remember that you cannot exercise only part of your vested options. You must exercise them together and then decide which shares to sell or keep.
 158	In the IRRP, there is no automatic exercise after 12 months. If you do not exercise within six months after vesting, your options lapse.
-160	My IRRP award has been confirmed! Its reference value is equal to 15% of my annual salary.
+160	My IRRP award has been confirmed! Its reference value is 15% of my annual salary.
 162	How should Carlos interpret the IRRP award he received?
-163	Congratulations! That's important recognition. Have you checked how it will be delivered?
-164	As an extra cash payment equal to 15% of his salary, which he will receive once the set period is completed.
-165	Yes, I'll receive nil-cost options. I want to be clear on what that 15% represents before planning how to make the most of my award.
+163	Congratulations! That's real recognition. Have you checked how it will be paid out?
+164	As an extra cash payment equal to 15% of his salary, paid once the set period ends.
+165	Yes, I'll get nil-cost options. I want to understand what that 15% represents before planning how to make the most of my award.
 166	As an individual award granted in nil-cost options, whose reference value was calculated on his salary, but whose future value will depend on the shares.
 167	As a number of shares whose final value is guaranteed by the percentage of salary used to calculate the award.
 168	The percentage of salary is used as a reference to calculate the IRRP award, but it does not guarantee its future value. That will depend on the value of the shares.
 171	The IRRP is granted as nil-cost options, not as a fixed cash payment. Its future value may vary.
-173	My IRRP options vested five months ago. I'm thinking of waiting for the share price to rise.
+173	My IRRP options vested five months ago. I'm thinking of waiting for the share price to go up.
 175	But don't you have a deadline to exercise them?
 176	What should Mateo do to avoid losing his options?
-177	Wait until the deadline so that EquatePlus automatically converts his options into shares.
-178	Yes, but I thought I could leave them pending and decide later.
-179	Wait until the share price rises, since vested options do not lapse.
+177	Wait until the deadline for EquatePlus to automatically convert his options into shares.
+178	Yes, but I thought I could leave them for now and decide later.
+179	Wait for the share price to rise, since vested options don't lapse.
 180	Exercise his options before the six months end, even if he decides to keep the resulting shares.
-181	Mateo must exercise his options within 6 months after vesting. He can keep the resulting shares if he wants to stay invested, but the key is not to let the deadline pass, otherwise the IRRP options lapse.
+181	Mateo must exercise his options within 6 months after vesting. He can keep the resulting shares if he wants to stay invested, but the key is not to miss the deadline, otherwise the IRRP options lapse.
 182	Remember that vesting your options does not mean they can remain unexercised indefinitely. Check what happens when the IRRP period ends.
 184	I can now exercise my IRRP options. I'd like to keep the shares because I think they could rise in value.
 185	What should Lucía consider before exercising her options?
-186	And what would happen with taxes if you decide not to sell them?
-187	That keeping the shares avoids any tax until she sells them.
-188	I thought I'd only have to pay tax when I sell my shares.
-189	That taxes only arise when she receives cash dividends.
-190	That exercising may trigger taxes even if she keeps the shares, depending on the rules in her country.
-191	Exercising options may create tax obligations even if you decide to keep the shares. Their treatment depends on the tax rules that apply in each country.
-192	Check when the main tax event can occur and whether the shares need to be sold for a tax obligation to arise.
+186	And what would happen with tax if you decide not to sell?
+187	That holding the shares avoids any tax until she sells them.
+188	I thought I'd only pay tax when I sell my shares.
+189	That tax only arises when she receives cash dividends.
+190	That exercising may trigger tax even if she keeps the shares, depending on the rules in her country.
+191	Exercising options can create a tax liability even if you decide to keep the shares. The treatment depends on the tax rules in each country.
+192	Check when the main tax event can occur, and whether the shares have to be sold for a tax liability to arise.
 194	You've completed all four levels of the IRRP route and earned your final badge.
 195	You're now ready to make more informed decisions about your IRRP award!
