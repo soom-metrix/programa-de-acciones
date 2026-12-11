@@ -56,7 +56,7 @@ def translate(slide, table, missing):
             v=table[s]
             if v=="RUNS":
                 for t in p.iter(A+'t'):
-                    t.text=(t.text or '').replace('Antes de 2026','Before 2026').replace('Desde 2026','From 2026')
+                    t.text=(t.text or '').replace('Antes de','Before').replace('Desde','From')
             else: set_para(p,v)
             done.add(s)
         elif not s.startswith(('Programación','Los slides','Al seleccionar','Al confirmar','Al terminar','Tarjetas','Parpadea','Todos los','DG:')) and table is not COMMON:

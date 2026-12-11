@@ -25,5 +25,32 @@
 1560,
 276
 ]
+},
+"Por cada dólar de capital empleado, Inchcape genera $0.25 de beneficio operativo": {
+"align": "center",
+"box": [
+465,
+722,
+955,
+830
+]
+},
+"No otorga derechos de voto en las juntas de accionistas.": {
+"align": "left",
+"box": [
+570,
+594,
+885,
+706
+]
+},
+"Puedes recibir dividendos si Inchcape los distribuye.": {
+"align": "left",
+"box": [
+1063,
+594,
+1345,
+742
+]
 }
 }
