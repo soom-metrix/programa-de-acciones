@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="es">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Inchcape · Programa de Acciones — Revisión ES / EN</title>
+<title>Inchcape · Share Plans Course — ES / EN Review</title>
 <style>
 :root{
   --bg:#f3f5f8; --card:#fff; --ink:#1b2430; --muted:#6b7686; --line:#dde3ea;
@@ -118,52 +118,52 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
 <body>
 <div id="app" class="cm">
   <div class="bar">
-    <h1>Inchcape · Programa de Acciones — Revisión ES / EN</h1>
+    <h1>Inchcape · Share Plans Course — ES / EN Review</h1>
     <nav class="mods" id="mods"></nav>
     <div class="jump">Slide <input id="jump" type="number" min="1" value="1"> <span id="total"></span></div>
     <span class="sp"></span>
-    <button class="btn" id="gdBtn">? Guía</button>
-    <button class="btn on" id="cmBtn" title="Activo: haz clic en un slide para comentar o arrastra sobre la imagen para marcar un área">💬 Modo comentario</button>
-    <button class="btn" id="drBtn">Comentarios<span class="badge" id="cnt">0</span></button>
+    <button class="btn" id="gdBtn">? Guide</button>
+    <button class="btn on" id="cmBtn" title="When on, click a slide to comment, or drag over the image to select an area">💬 Comment mode</button>
+    <button class="btn" id="drBtn">Comments<span class="badge" id="cnt">0</span></button>
   </div>
   <div class="prog"><i id="progBar"></i></div>
   <div class="heads">
-    <div class="head"><div class="lbl">Idioma base · Original</div><div class="ttl">Español</div></div>
-    <div class="head"><div class="lbl">Traducción</div><div class="ttl">English</div></div>
+    <div class="head"><div class="lbl">Base language · Original</div><div class="ttl">Spanish</div></div>
+    <div class="head"><div class="lbl">Translation</div><div class="ttl">English</div></div>
   </div>
   <div id="scroll"></div>
 </div>
 
-<aside id="drawer" aria-label="Comentarios">
-  <header><h2>Comentarios del módulo</h2><button id="drClose">Cerrar ✕</button></header>
+<aside id="drawer" aria-label="Comments">
+  <header><h2>Module comments</h2><button id="drClose">Close ✕</button></header>
   <div class="tools">
-    <select id="fFilt" aria-label="Filtrar"><option value="all">Todos</option><option value="open">Pendientes</option><option value="done">Resueltos</option><option value="es">Solo español</option><option value="en">Solo inglés</option></select>
+    <select id="fFilt" aria-label="Filter"><option value="all">All</option><option value="open">Open</option><option value="done">Resolved</option><option value="es">Spanish only</option><option value="en">English only</option></select>
     <button class="pri" id="bCsv">⬇ CSV</button>
     <button id="bJson">⬇ JSON</button>
-    <button id="bCopy">Copiar</button>
-    <button id="bImp">Importar…</button>
+    <button id="bCopy">Copy</button>
+    <button id="bImp">Import…</button>
   </div>
   <div id="clist"></div>
   <input type="file" id="fImp" accept=".json,application/json" hidden>
 </aside>
 
 <div id="guideBg" hidden></div>
-<div id="guide" hidden role="dialog" aria-label="Guía">
+<div id="guide" hidden role="dialog" aria-label="Guide">
   <button class="x" id="gdX">✕</button>
-  <h2>Cómo revisar este curso</h2>
-  <p class="lead">Cada fila es un slide del curso: a la izquierda la versión en español y a la derecha la versión en inglés, con la locución debajo de cada imagen. Ambas columnas se desplazan juntas.</p>
+  <h2>How to review this course</h2>
+  <p class="lead">Each row is one slide of the course: the Spanish version on the left and the English version on the right, with the voice-over script below each image. Both columns scroll together.</p>
   <div class="steps">
-    <div class="st"><b>1. Elige el módulo</b><p>Arriba están los dos módulos: M1 (Ruta PSP) y M2 (Ruta IRRP).</p></div>
-    <div class="st"><b>2. Comenta</b><p>Con el modo comentario activo, haz clic en cualquier punto del slide o del texto para dejar una nota.</p></div>
-    <div class="st"><b>3. Marca un área</b><p>Arrastra sobre la imagen para seleccionar una zona: se guarda una captura junto con tu comentario.</p></div>
-    <div class="st"><b>4. Envía tus notas</b><p>En «Comentarios» puedes exportar a CSV o JSON, copiarlos o abrir cada uno como issue en GitHub.</p></div>
+    <div class="st"><b>1. Choose the module</b><p>The two modules are at the top: M1 (PSP Route) and M2 (IRRP Route).</p></div>
+    <div class="st"><b>2. Comment</b><p>With comment mode on, click anywhere on a slide or its text to leave a note.</p></div>
+    <div class="st"><b>3. Select an area</b><p>Drag over the image to select a region: a screenshot is saved with your comment.</p></div>
+    <div class="st"><b>4. Send your notes</b><p>In “Comments” you can export to CSV or JSON, copy them, or open each one as a GitHub issue.</p></div>
   </div>
-  <p class="tips"><b>Slides ocultos:</b> en el M2 hay slides marcados con una banda amarilla. Están ocultos en el PPT porque se repiten con el M1, pero el colaborador que elija esa ruta sí los verá.<br><b>Importante:</b> los comentarios se guardan solo en este navegador. Antes de cerrar, expórtalos y envíalos.</p>
-  <div class="go"><button id="gdGo">Empezar</button></div>
+  <p class="tips"><b>Hidden slides:</b> in M2, some slides are marked with a yellow band. They are hidden in the PowerPoint because they repeat M1 content in the route, but employees who choose that route will see them.<br><b>Important:</b> comments are saved only in this browser. Before closing, export them and send them.</p>
+  <div class="go"><button id="gdGo">Start</button></div>
 </div>
 <div id="toast"></div>
 
-<script src="data.js?v=202612111242"></script>
+<script src="data.js?v=202612111246"></script>
 <script>
 "use strict";
 /* ===== Configuración ===== */
@@ -182,7 +182,7 @@ let comments = [];
 let author = "";
 try { const st = JSON.parse(localStorage.getItem(STORE_KEY) || "{}"); comments = st.comments || []; author = st.author || ""; } catch (e) {}
 try { const h = location.hash.match(/^#(m\d)/); if (h && MODS.some(m => m.id === h[1])) cur = h[1]; } catch (e) {}
-function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify({ comments, author })); } catch (e) { toast("No se pudo guardar en este navegador. Exporta tus comentarios."); } }
+function save() { try { localStorage.setItem(STORE_KEY, JSON.stringify({ comments, author })); } catch (e) { toast("Could not save in this browser. Please export your comments."); } }
 function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 2600); }
 const mod = () => MODS.find(m => m.id === cur);
 const slideOf = n => mod().slides.find(s => s.n === n);
@@ -200,10 +200,10 @@ function fmtText(t) {
 function card(s, side) {
   const img = side === "es" ? s.es_img : s.en_img;
   const txt = fmtText(side === "es" ? s.es : s.en);
-  const lab = side === "es" ? "Locución" : "Voice-over";
+  const lab = side === "es" ? "Voice-over (Spanish)" : "Voice-over (English)";
   return `<div class="card${s.hidden ? " hid" : ""}" data-n="${s.n}" data-side="${side}">
-    <div class="im">${img ? `<img loading="lazy" decoding="async" src="${esc(img)}" alt="Slide ${s.n} ${side.toUpperCase()}">` : `<div class="pend">${s.noimg ? (side === "es" ? "Sin imagen: el slide solo tiene el sonido de cierre." : "No image: this slide only has the closing sound.") : "Imagen pendiente"}</div>`}</div>
-    <div class="txt${txt ? "" : " none"}"><span class="lab">${lab}</span>${txt || (side === "es" ? "Sin locución" : "No voice-over")}</div>
+    <div class="im">${img ? `<img loading="lazy" decoding="async" src="${esc(img)}" alt="Slide ${s.n} ${side.toUpperCase()}">` : `<div class="pend">${s.noimg ? "No image: this slide only has the closing sound." : "Image pending"}</div>`}</div>
+    <div class="txt${txt ? "" : " none"}"><span class="lab">${lab}</span>${txt || "No voice-over"}</div>
   </div>`;
 }
 function render() {
@@ -216,10 +216,10 @@ function render() {
   }
   sc.innerHTML = m.slides.map(s => `<div class="row" id="r${s.n}">
       <div class="num">SLIDE ${s.n}${s.section ? `<span class="sec">· ${esc(s.section)}</span>` : ""}</div>
-      ${s.hidden ? `<div class="hidnote"><b>⚠ ES:</b>${esc(HIDDEN_NOTE.es)}<br><b>⚠ EN:</b>${esc(HIDDEN_NOTE.en)}${s.from ? `<br><small>${s.adapted ? `Imagen: slide ${s.from} del M1 adaptado a la ruta IRRP (textos «Ruta IRRP» / «Conocer la Ruta PSP», según el PPT del M2).` : `Imagen: slide ${s.from} del M1 (mismo contenido; este slide no viene en el PDF del M2).`}</small>` : ""}</div>` : ""}
+      ${s.hidden ? `<div class="hidnote"><b>⚠ Note:</b> ${esc(HIDDEN_NOTE.en)}${s.from ? `<br><small>${s.adapted ? `Image: M1 slide ${s.from}, adapted to the IRRP route (“Ruta IRRP” / “Conocer la Ruta PSP”, as in the M2 PowerPoint).` : `Image: M1 slide ${s.from} (same content; this slide is not included in the M2 PDF).`}</small>` : ""}</div>` : ""}
       ${card(s, "es")}${card(s, "en")}
     </div>`).join("");
-  $("#total").textContent = "de " + m.slides[m.slides.length - 1].n;
+  $("#total").textContent = "of " + m.slides[m.slides.length - 1].n;
   $("#jump").min = m.slides[0].n;
   drawPins(); updateCount(); onScroll();
 }
@@ -261,11 +261,11 @@ function openNew(cardEl, x, y, cx, cy, reg) {
   closePop();
   const n = +cardEl.dataset.n, side = cardEl.dataset.side;
   pop = document.createElement("div"); pop.className = "pop";
-  pop.innerHTML = `<div class="meta">Slide ${n} · ${side === "es" ? "Español" : "English"}</div>
-    ${reg ? `<img class="shot" src="${reg.shot}" alt="Área seleccionada">` : ""}
-    <label>Tu nombre</label><input id="pAuth" value="${esc(author)}" placeholder="Nombre y apellido">
-    <label>Comentario</label><textarea id="pText" placeholder="Escribe tu observación o la corrección sugerida…"></textarea>
-    <div class="acts"><button id="pCancel">Cancelar</button><button class="pri" id="pSave">Guardar</button></div>`;
+  pop.innerHTML = `<div class="meta">Slide ${n} · ${side === "es" ? "Spanish" : "English"}</div>
+    ${reg ? `<img class="shot" src="${reg.shot}" alt="Selected area">` : ""}
+    <label>Your name</label><input id="pAuth" value="${esc(author)}" placeholder="First and last name">
+    <label>Comment</label><textarea id="pText" placeholder="Write your observation or suggested correction…"></textarea>
+    <div class="acts"><button id="pCancel">Cancel</button><button class="pri" id="pSave">Save</button></div>`;
   placePop(cx, cy);
   (author ? pop.querySelector("#pText") : pop.querySelector("#pAuth")).focus();
   pop.querySelector("#pCancel").onclick = closePop;
@@ -274,7 +274,7 @@ function openNew(cardEl, x, y, cx, cy, reg) {
     author = pop.querySelector("#pAuth").value.trim();
     const c = { id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), mod: cur, slide: n, side, x: +x.toFixed(2), y: +y.toFixed(2), text, author, ts: new Date().toISOString(), resolved: false };
     if (reg) Object.assign(c, { shot: reg.shot, rx: reg.rx, ry: reg.ry, rw: reg.rw, rh: reg.rh });
-    comments.push(c); save(); closePop(); drawPins(); updateCount(); renderList(); toast("Comentario guardado");
+    comments.push(c); save(); closePop(); drawPins(); updateCount(); renderList(); toast("Comment saved");
   };
 }
 function openView(id, cx, cy) {
@@ -282,18 +282,18 @@ function openView(id, cx, cy) {
   const c = comments.find(k => k.id === id); if (!c) return;
   const reps = comments.filter(r => r.parent === id);
   pop = document.createElement("div"); pop.className = "pop";
-  pop.innerHTML = `<div class="meta">Slide ${c.slide} · ${c.side === "es" ? "Español" : "English"} · ${esc(c.author || "Anónimo")} · ${new Date(c.ts).toLocaleString()}</div>
+  pop.innerHTML = `<div class="meta">Slide ${c.slide} · ${c.side === "es" ? "Spanish" : "English"} · ${esc(c.author || "Anonymous")} · ${new Date(c.ts).toLocaleString()}</div>
     ${c.shot ? `<img class="shot" src="${c.shot}" alt="">` : ""}
     <div class="body">${esc(c.text)}</div>
-    ${reps.map(r => `<div class="rp"><div class="rh">${esc(r.author || "Anónimo")} · ${new Date(r.ts).toLocaleString()}</div><div class="rt">${esc(r.text)}</div></div>`).join("")}
-    <label>Responder</label><textarea id="vRep" style="min-height:56px" placeholder="Escribe una respuesta…"></textarea>
-    <div class="acts"><button class="dng" id="vDel">Eliminar</button><button id="vRes">${c.resolved ? "Reabrir" : "Marcar resuelto"}</button><button class="pri" id="vSend">Responder</button></div>`;
+    ${reps.map(r => `<div class="rp"><div class="rh">${esc(r.author || "Anonymous")} · ${new Date(r.ts).toLocaleString()}</div><div class="rt">${esc(r.text)}</div></div>`).join("")}
+    <label>Reply</label><textarea id="vRep" style="min-height:56px" placeholder="Write a reply…"></textarea>
+    <div class="acts"><button class="dng" id="vDel">Delete</button><button id="vRes">${c.resolved ? "Reopen" : "Mark resolved"}</button><button class="pri" id="vSend">Reply</button></div>`;
   placePop(cx, cy);
-  pop.querySelector("#vDel").onclick = () => { if (!confirm("¿Eliminar este comentario?")) return; comments = comments.filter(k => k.id !== id && k.parent !== id); save(); closePop(); drawPins(); updateCount(); renderList(); };
+  pop.querySelector("#vDel").onclick = () => { if (!confirm("Delete this comment?")) return; comments = comments.filter(k => k.id !== id && k.parent !== id); save(); closePop(); drawPins(); updateCount(); renderList(); };
   pop.querySelector("#vRes").onclick = () => { c.resolved = !c.resolved; save(); closePop(); drawPins(); updateCount(); renderList(); };
   pop.querySelector("#vSend").onclick = () => {
     const t = pop.querySelector("#vRep").value.trim(); if (!t) return;
-    if (!author) author = prompt("Tu nombre:") || "";
+    if (!author) author = prompt("Your name:") || "";
     comments.push({ id: "r" + Date.now().toString(36), parent: id, mod: c.mod, slide: c.slide, side: c.side, text: t, author, ts: new Date().toISOString() });
     save(); openView(id, cx, cy); renderList();
   };
@@ -356,7 +356,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") { closePop()
 function issueUrl(c) {
   const m = MODS.find(x => x.id === c.mod);
   const title = `[${m ? m.short : c.mod}] Slide ${c.slide} (${c.side.toUpperCase()}): ${c.text.slice(0, 60)}`;
-  const body = `**Módulo:** ${m ? m.title : c.mod}\n**Slide:** ${c.slide}\n**Lado:** ${c.side === "es" ? "Español" : "English"}\n**Autor:** ${c.author || "-"}\n**Fecha:** ${c.ts}\n\n${c.text}\n\n_Enlace:_ ${location.origin + location.pathname}#${c.mod}-s${c.slide}`;
+  const body = `**Module:** ${m ? m.title : c.mod}\n**Slide:** ${c.slide}\n**Side:** ${c.side === "es" ? "Spanish" : "English"}\n**Author:** ${c.author || "-"}\n**Date:** ${c.ts}\n\n${c.text}\n\n_Link:_ ${location.origin + location.pathname}#${c.mod}-s${c.slide}`;
   return `https://github.com/${REPO}/issues/new?labels=review&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 function renderList() {
@@ -369,12 +369,12 @@ function renderList() {
   $("#clist").innerHTML = rs.length ? rs.map(c => {
     const nrep = comments.filter(r => r.parent === c.id).length;
     return `<div class="ci${c.resolved ? " done" : ""}" data-id="${c.id}">
-      <div class="t"><b>#${all.indexOf(c) + 1}</b><span>Slide ${c.slide}</span><span>${c.side === "es" ? "Español" : "English"}</span><span>${esc(c.author || "Anónimo")}</span>${c.resolved ? "<span>✔ resuelto</span>" : ""}${nrep ? `<span>${nrep} resp.</span>` : ""}</div>
+      <div class="t"><b>#${all.indexOf(c) + 1}</b><span>Slide ${c.slide}</span><span>${c.side === "es" ? "Spanish" : "English"}</span><span>${esc(c.author || "Anonymous")}</span>${c.resolved ? "<span>✔ resolved</span>" : ""}${nrep ? `<span>${nrep} replies</span>` : ""}</div>
       ${c.shot ? `<img class="shot" src="${c.shot}" alt="">` : ""}
       <div class="x">${esc(c.text)}</div>
-      <a class="gh" href="${issueUrl(c)}" target="_blank" rel="noopener">Guardar en GitHub como issue ↗</a>
+      <a class="gh" href="${issueUrl(c)}" target="_blank" rel="noopener">Save to GitHub as an issue ↗</a>
     </div>`;
-  }).join("") : `<div class="empty">Aún no hay comentarios en este módulo.</div>`;
+  }).join("") : `<div class="empty">No comments in this module yet.</div>`;
 }
 $("#clist").onclick = e => {
   if (e.target.closest("a")) return;
@@ -387,27 +387,27 @@ $("#clist").onclick = e => {
 $("#fFilt").onchange = renderList;
 function rowsForExport() {
   return comments.filter(c => !c.parent).map(c => ({
-    modulo: c.mod, slide: c.slide, lado: c.side, autor: c.author || "", fecha: c.ts, estado: c.resolved ? "resuelto" : "pendiente", comentario: c.text,
-    respuestas: comments.filter(r => r.parent === c.id).map(r => `${r.author || "Anónimo"}: ${r.text}`).join(" | ")
-  })).sort((a, b) => a.modulo.localeCompare(b.modulo) || a.slide - b.slide);
+    module: c.mod, slide: c.slide, side: c.side, author: c.author || "", date: c.ts, status: c.resolved ? "resolved" : "open", comment: c.text,
+    replies: comments.filter(r => r.parent === c.id).map(r => `${r.author || "Anonymous"}: ${r.text}`).join(" | ")
+  })).sort((a, b) => a.module.localeCompare(b.module) || a.slide - b.slide);
 }
 function download(name, text, type) { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; document.body.appendChild(a); a.click(); a.remove(); }
 $("#bCsv").onclick = () => {
-  const rows = rowsForExport(); if (!rows.length) { toast("No hay comentarios"); return; }
+  const rows = rowsForExport(); if (!rows.length) { toast("No comments yet"); return; }
   const keys = Object.keys(rows[0]); const q = v => '"' + String(v).replace(/"/g, '""') + '"';
-  download("comentarios_programa_acciones.csv", "﻿" + [keys.join(","), ...rows.map(r => keys.map(k => q(r[k])).join(","))].join("\n"), "text/csv;charset=utf-8");
+  download("comments_share_plans_review.csv", "﻿" + [keys.join(","), ...rows.map(r => keys.map(k => q(r[k])).join(","))].join("\n"), "text/csv;charset=utf-8");
 };
-$("#bJson").onclick = () => download("comentarios_programa_acciones.json", JSON.stringify(comments, null, 1), "application/json");
+$("#bJson").onclick = () => download("comments_share_plans_review.json", JSON.stringify(comments, null, 1), "application/json");
 $("#bCopy").onclick = () => {
-  const t = rowsForExport().map(r => `[${r.modulo}] Slide ${r.slide} (${r.lado}) — ${r.autor}: ${r.comentario}${r.respuestas ? "\n   ↳ " + r.respuestas : ""}`).join("\n");
-  if (!t) { toast("No hay comentarios"); return; }
-  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Copiado al portapapeles"), () => { prompt("Copia el texto:", t); });
+  const t = rowsForExport().map(r => `[${r.module}] Slide ${r.slide} (${r.side}) — ${r.author}: ${r.comment}${r.replies ? "\n   ↳ " + r.replies : ""}`).join("\n");
+  if (!t) { toast("No comments yet"); return; }
+  (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => toast("Copied to clipboard"), () => { prompt("Copy the text:", t); });
 };
 $("#bImp").onclick = () => $("#fImp").click();
 $("#fImp").onchange = e => {
   const f = e.target.files[0]; if (!f) return;
-  f.text().then(t => { const arr = JSON.parse(t); let k = 0; arr.forEach(c => { if (c && c.id && !comments.some(x => x.id === c.id)) { comments.push(c); k++; } }); save(); drawPins(); updateCount(); renderList(); toast(k + " comentarios importados"); })
-    .catch(() => toast("Archivo no válido"));
+  f.text().then(t => { const arr = JSON.parse(t); let k = 0; arr.forEach(c => { if (c && c.id && !comments.some(x => x.id === c.id)) { comments.push(c); k++; } }); save(); drawPins(); updateCount(); renderList(); toast(k + " comments imported"); })
+    .catch(() => toast("Invalid file"));
   e.target.value = "";
 };
 

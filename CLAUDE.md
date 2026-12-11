@@ -10,6 +10,9 @@ Base en **español**; se tradujo al **inglés**. Dos módulos:
 
 La entrega es una página de revisión en GitHub Pages (mismo modelo que `soom-metrix/inchcape-reward`): español a la izquierda, inglés a la derecha, una fila por slide con la imagen y la locución debajo, comentarios del revisor (clic = pin, arrastre = área con captura), exportación CSV/JSON/copiar e issue de GitHub por comentario.
 
+## Idioma de la interfaz
+Los revisores hablan inglés: **todas las indicaciones de la página van en inglés** (guía, botones, nota de slides ocultos, exportaciones, secciones). El contenido de los slides sigue en ES (izquierda) / EN (derecha).
+
 ## Regla de slides ocultos (M2)
 En el PPT del M2 hay slides ocultos (`show="0"`) porque se repiten con el M1 en la ruta, pero el colaborador que elija esa ruta sí los ve.
 `build_site.py` los detecta solo y la página les pone una banda amarilla con la nota (ES/EN) definida en `HIDDEN_NOTE` de `index.html`.
