@@ -129,8 +129,8 @@ body{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:va
   </div>
   <div class="prog"><i id="progBar"></i></div>
   <div class="heads">
-    <div class="head"><div class="lbl">Base language · Original</div><div class="ttl">Spanish</div></div>
-    <div class="head"><div class="lbl">Translation</div><div class="ttl">English</div></div>
+    <div class="head"><div class="lbl">Base language · Original</div><div class="ttl notranslate" translate="no">Spanish</div></div>
+    <div class="head"><div class="lbl">Translation</div><div class="ttl notranslate" translate="no">English</div></div>
   </div>
   <div id="scroll"></div>
 </div>
@@ -247,7 +247,7 @@ function card(s, side) {
   const lab = side === "es" ? "Voice-over (Spanish)" : "Voice-over (English)";
   return `<div class="card${s.hidden ? " hid" : ""}" data-n="${s.n}" data-side="${side}">
     <div class="im">${img ? `<img loading="lazy" decoding="async" src="${esc(img)}" alt="Slide ${s.n} ${side.toUpperCase()}">` : `<div class="pend">${s.noimg ? "No image: this slide only has the closing sound." : "Image pending"}</div>`}</div>
-    <div class="txt${txt ? "" : " none"}"><span class="lab">${lab}</span>${txt || "No voice-over"}</div>
+    <div class="txt${txt ? "" : " none"}"><span class="lab">${lab}</span><div class="notranslate" translate="no" lang="${side}">${txt || "No voice-over"}</div></div>
   </div>`;
 }
 function render() {
