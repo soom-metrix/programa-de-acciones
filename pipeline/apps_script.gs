@@ -3,14 +3,13 @@
 const SHEET_ID = '1rNCVrcQGVIJD0vxtEejvfmvxxjjMKuHs3veyx5mJgPo';
 const SHEET_NAME = 'Comments';
 const TOKEN = 'psp-irrp-2026-Wd4Lm8Qx2';
-const FOLDER_NAME = 'Inchcape Share Plans - Screenshots';
+const FOLDER_ID = '1CUUSRghRc39fP0zfZoKK5SoqgYVly043'; // carpeta de capturas en «01. Cronograma» (por ID: se puede renombrar)
 const ID_COL = 10; // columna J
 
 function sh_() { return SpreadsheetApp.openById(SHEET_ID).getSheetByName(SHEET_NAME); }
 
 function getFolder_() {
-  const it = DriveApp.getFoldersByName(FOLDER_NAME);
-  return it.hasNext() ? it.next() : DriveApp.createFolder(FOLDER_NAME);
+  return DriveApp.getFolderById(FOLDER_ID);
 }
 
 function findRow_(sh, id) {
